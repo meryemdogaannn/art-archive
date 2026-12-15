@@ -1,0 +1,4202 @@
+[
+  {
+    "source_id": "painting_28560",
+    "title": "The Bedroom",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_28560.jpg"
+  },
+  {
+    "source_id": "painting_20684",
+    "title": "Paris Street; Rainy Day",
+    "artist": "Gustave Caillebotte (French, 1848–1894)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_20684.jpg"
+  },
+  {
+    "source_id": "painting_27992",
+    "title": "A Sunday on La Grande Jatte — 1884",
+    "artist": "Georges Seurat (French, 1859–1891)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27992.jpg"
+  },
+  {
+    "source_id": "painting_87479",
+    "title": "The Assumption of the Virgin",
+    "artist": "El Greco (Doménikos Theotokópoulos; Greek, active in Spain, 1541–1614)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_87479.jpg"
+  },
+  {
+    "source_id": "painting_64818",
+    "title": "Stacks of Wheat (End of Summer)",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_64818.jpg"
+  },
+  {
+    "source_id": "painting_16568",
+    "title": "Water Lilies",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16568.jpg"
+  },
+  {
+    "source_id": "painting_14655",
+    "title": "Two Sisters (On the Terrace)",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14655.jpg"
+  },
+  {
+    "source_id": "painting_80607",
+    "title": "Self-Portrait",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_80607.jpg"
+  },
+  {
+    "source_id": "painting_111442",
+    "title": "The Child's Bath",
+    "artist": "Mary Cassatt (American, 1844–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111442.jpg"
+  },
+  {
+    "source_id": "painting_61128",
+    "title": "At the Moulin Rouge",
+    "artist": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_61128.jpg"
+  },
+  {
+    "source_id": "painting_16571",
+    "title": "Arrival of the Normandy Train, Gare Saint-Lazare",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16571.jpg"
+  },
+  {
+    "source_id": "painting_111436",
+    "title": "The Basket of Apples",
+    "artist": "Paul Cezanne (French, 1839–1906)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111436.jpg"
+  },
+  {
+    "source_id": "painting_11723",
+    "title": "Woman at Her Toilette",
+    "artist": "Berthe Morisot (French, 1841–1895)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_11723.jpg"
+  },
+  {
+    "source_id": "painting_15468",
+    "title": "Saint George and the Dragon",
+    "artist": "Bernat Martorell (Spanish, active from 1427–died 1452)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_15468.jpg"
+  },
+  {
+    "source_id": "painting_90048",
+    "title": "Distant View of Niagara Falls",
+    "artist": "Thomas Cole (American, born England, 1801–1848)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_90048.jpg"
+  },
+  {
+    "source_id": "painting_14598",
+    "title": "The Beach at Sainte-Adresse",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14598.jpg"
+  },
+  {
+    "source_id": "painting_80084",
+    "title": "The Crucifixion",
+    "artist": "Francisco de Zurbarán (Spanish, 1598–1664)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_80084.jpg"
+  },
+  {
+    "source_id": "painting_8991",
+    "title": "Improvisation No. 30 (Cannons)",
+    "artist": "Vasily Kandinsky\nBorn Moscow (formerly Russian Empire, now Russia), 1866; died Neuilly-sur-Seine, France, 1944",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_8991.jpg"
+  },
+  {
+    "source_id": "painting_25865",
+    "title": "The Herring Net",
+    "artist": "Winslow Homer (American, 1836–1910)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_25865.jpg"
+  },
+  {
+    "source_id": "painting_154235",
+    "title": "The Girl by the Window",
+    "artist": "Edvard Munch (Norwegian, 1863–1944)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_154235.jpg"
+  },
+  {
+    "source_id": "painting_16487",
+    "title": "The Bay of Marseille, Seen from L'Estaque",
+    "artist": "Paul Cezanne (French, 1839–1906)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16487.jpg"
+  },
+  {
+    "source_id": "painting_59847",
+    "title": "Cupid Chastised",
+    "artist": "Bartolomeo Manfredi (Italian, 1582–1622)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_59847.jpg"
+  },
+  {
+    "source_id": "painting_869",
+    "title": "The Watermill with the Great Red Roof",
+    "artist": "Meindert Hobbema (Dutch, 1638–1709)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_869.jpg"
+  },
+  {
+    "source_id": "painting_69780",
+    "title": "The Fountain, Villa Torlonia, Frascati, Italy",
+    "artist": "John Singer Sargent (American, 1856–1925)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_69780.jpg"
+  },
+  {
+    "source_id": "painting_109819",
+    "title": "Lozenge Composition with Yellow, Black, Blue, Red, and Gray",
+    "artist": "Piet Mondrian\nDutch, 1872–1944",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_109819.jpg"
+  },
+  {
+    "source_id": "painting_56905",
+    "title": "Nocturne: Blue and Gold—Southampton Water",
+    "artist": "James McNeill Whistler (American, 1834–1903)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_56905.jpg"
+  },
+  {
+    "source_id": "painting_81558",
+    "title": "Acrobats at the Cirque Fernando (Francisca and Angelina Wartenberg)",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81558.jpg"
+  },
+  {
+    "source_id": "painting_5848",
+    "title": "Landscape with Saint John on Patmos",
+    "artist": "Nicolas Poussin (French, 1594–1665)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_5848.jpg"
+  },
+  {
+    "source_id": "painting_4796",
+    "title": "Fishing Boats with Hucksters Bargaining for Fish",
+    "artist": "Joseph Mallord William Turner (English, 1775–1851)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4796.jpg"
+  },
+  {
+    "source_id": "painting_109780",
+    "title": "Love of Winter",
+    "artist": "George Wesley Bellows (American, 1882–1925)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_109780.jpg"
+  },
+  {
+    "source_id": "painting_14572",
+    "title": "The Millinery Shop",
+    "artist": "Edgar Degas (French, 1834–1917)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14572.jpg"
+  },
+  {
+    "source_id": "painting_95998",
+    "title": "Old Man with a Gold Chain",
+    "artist": "Rembrandt van Rijn (Dutch, 1606–1669)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_95998.jpg"
+  },
+  {
+    "source_id": "painting_20579",
+    "title": "Hercules and the Lernaean Hydra",
+    "artist": "Gustave Moreau (French, 1826-1898)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_20579.jpg"
+  },
+  {
+    "source_id": "painting_27984",
+    "title": "Woman before an Aquarium",
+    "artist": "Henri Matisse\nFrench, 1869–1954",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27984.jpg"
+  },
+  {
+    "source_id": "painting_16146",
+    "title": "Equestrienne (At the Cirque Fernando)",
+    "artist": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16146.jpg"
+  },
+  {
+    "source_id": "painting_16499",
+    "title": "Jesus Mocked by the Soldiers",
+    "artist": "Édouard Manet (French, 1832–1883)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16499.jpg"
+  },
+  {
+    "source_id": "painting_146701",
+    "title": "Mountain Brook",
+    "artist": "Albert Bierstadt (American, born Solingen, Prussia, now Germany, 1830–1902)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_146701.jpg"
+  },
+  {
+    "source_id": "painting_84709",
+    "title": "Still Life with Game Fowl",
+    "artist": "Juan Sánchez Cotán (Spanish, 1560–1627)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_84709.jpg"
+  },
+  {
+    "source_id": "painting_19339",
+    "title": "Arlésiennes (Mistral)",
+    "artist": "Paul Gauguin (French, 1848–1903)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_19339.jpg"
+  },
+  {
+    "source_id": "painting_28849",
+    "title": "A City Park",
+    "artist": "William Merritt Chase (American, 1849–1916)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_28849.jpg"
+  },
+  {
+    "source_id": "painting_15401",
+    "title": "At Mouquin's",
+    "artist": "William Glackens (American, 1870–1938)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_15401.jpg"
+  },
+  {
+    "source_id": "painting_193664",
+    "title": "The Captive Slave (Ira Aldridge)",
+    "artist": "John Philip Simpson (English, 1782–1847)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_193664.jpg"
+  },
+  {
+    "source_id": "painting_64724",
+    "title": "The Home of the Heron",
+    "artist": "George Inness (American, 1825–1894)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_64724.jpg"
+  },
+  {
+    "source_id": "painting_81512",
+    "title": "Interrupted Reading",
+    "artist": "Jean-Baptiste-Camille Corot (French, 1796–1875)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81512.jpg"
+  },
+  {
+    "source_id": "painting_44892",
+    "title": "Fish (Still Life)",
+    "artist": "Édouard Manet (French, 1832–1883)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_44892.jpg"
+  },
+  {
+    "source_id": "painting_4575",
+    "title": "Judith",
+    "artist": "Jan Sanders van Hemessen (Netherlandish, active c. 1519–1556)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4575.jpg"
+  },
+  {
+    "source_id": "painting_144969",
+    "title": "The Interior of the Palm House on the Pfaueninsel Near Potsdam",
+    "artist": "Carl Blechen (German, 1798–1840)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_144969.jpg"
+  },
+  {
+    "source_id": "painting_44018",
+    "title": "Croquet Scene",
+    "artist": "Winslow Homer (American, 1836–1910)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_44018.jpg"
+  },
+  {
+    "source_id": "painting_76571",
+    "title": "View of Cotopaxi",
+    "artist": "Frederic Edwin Church (American, 1826–1900)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_76571.jpg"
+  },
+  {
+    "source_id": "painting_110507",
+    "title": "In the Sea",
+    "artist": "Arnold Böcklin (Swiss, 1827–1901)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_110507.jpg"
+  },
+  {
+    "source_id": "painting_16551",
+    "title": "Beata Beatrix",
+    "artist": "Dante Gabriel Rossetti (English, 1828–1882)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16551.jpg"
+  },
+  {
+    "source_id": "painting_62042",
+    "title": "Still Life with Dead Game, Fruits, and Vegetables in a Market",
+    "artist": "Frans Snyders (Flemish, 1579-1657)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_62042.jpg"
+  },
+  {
+    "source_id": "painting_97910",
+    "title": "The Advance-Guard, or The Military Sacrifice (The Ambush)",
+    "artist": "Frederic Remington (American, 1861–1909)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_97910.jpg"
+  },
+  {
+    "source_id": "painting_105466",
+    "title": "The Battle between the Gods and the Giants",
+    "artist": "Joachim Antonisz. Wtewael (Dutch, c. 1566–1638)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_105466.jpg"
+  },
+  {
+    "source_id": "painting_62371",
+    "title": "Madame Cezanne in a Yellow Chair",
+    "artist": "Paul Cezanne (French, 1839–1906)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_62371.jpg"
+  },
+  {
+    "source_id": "painting_57051",
+    "title": "The Fountains",
+    "artist": "Hubert Robert (French, 1733-1808)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_57051.jpg"
+  },
+  {
+    "source_id": "painting_111317",
+    "title": "Amédée-David, the Comte de Pastoret",
+    "artist": "Jean-Auguste-Dominique Ingres (French, 1780-1867)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111317.jpg"
+  },
+  {
+    "source_id": "painting_14591",
+    "title": "Woman Reading",
+    "artist": "Édouard Manet (French, 1832–1883)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14591.jpg"
+  },
+  {
+    "source_id": "painting_23972",
+    "title": "Virgin and Child with the Young Saint John the Baptist",
+    "artist": "Correggio (Antonio Allegri; Italian, 1489–1534)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_23972.jpg"
+  },
+  {
+    "source_id": "painting_16327",
+    "title": "The Annunciation",
+    "artist": "Jean Hey (Master of Moulins; Netherlandish, c. 1480-c.1504)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16327.jpg"
+  },
+  {
+    "source_id": "painting_60812",
+    "title": "Merahi metua no Tehamana (Tehamana Has Many Parents or The Ancestors of Tehamana)",
+    "artist": "Paul Gauguin (French, 1848–1903)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_60812.jpg"
+  },
+  {
+    "source_id": "painting_27307",
+    "title": "Madame de Pastoret and Her Son",
+    "artist": "Jacques-Louis David (French, 1748–1825)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27307.jpg"
+  },
+  {
+    "source_id": "painting_100829",
+    "title": "Magnolias on Light Blue Velvet Cloth",
+    "artist": "Martin Johnson Heade (American, 1819–1904)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_100829.jpg"
+  },
+  {
+    "source_id": "painting_111559",
+    "title": "Boy on a Ram",
+    "artist": "Francisco José de Goya y Lucientes (Spanish, 1746–1828)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111559.jpg"
+  },
+  {
+    "source_id": "painting_184371",
+    "title": "The Nativity",
+    "artist": "Fra Bartolommeo (Baccio della Porta; Italian, 1472-1517)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_184371.jpg"
+  },
+  {
+    "source_id": "painting_127644",
+    "title": "Autumn Maples with Poem Slips",
+    "artist": "Tosa Mitsuoki\nJapanese, 1617-1691",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_127644.jpg"
+  },
+  {
+    "source_id": "painting_88793",
+    "title": "Retable and Frontal of the Life of Christ and the Virgin",
+    "artist": "Spanish",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_88793.jpg"
+  },
+  {
+    "source_id": "painting_72801",
+    "title": "Icebound",
+    "artist": "John Henry Twachtman (American, 1853–1902)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_72801.jpg"
+  },
+  {
+    "source_id": "painting_14574",
+    "title": "Henri Degas and His Niece Lucie Degas (The Artist's Uncle and Cousin)",
+    "artist": "Edgar Degas (French, 1834–1917)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14574.jpg"
+  },
+  {
+    "source_id": "painting_120154",
+    "title": "Still Life—Strawberries, Nuts, &c.",
+    "artist": "Raphaelle Peale (American, 1774–1825)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_120154.jpg"
+  },
+  {
+    "source_id": "painting_111617",
+    "title": "Cabin in the Cotton",
+    "artist": "Horace Pippin (American, 1888–1946)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111617.jpg"
+  },
+  {
+    "source_id": "painting_16488",
+    "title": "Armida Encounters the Sleeping Rinaldo",
+    "artist": "Giovanni Battista Tiepolo (Italian, 1696–1770)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16488.jpg"
+  },
+  {
+    "source_id": "painting_16169",
+    "title": "The Beheading of Saint John the Baptist",
+    "artist": "Giovanni di Paolo (Italian, 1398–1482)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16169.jpg"
+  },
+  {
+    "source_id": "painting_27987",
+    "title": "Jacques and Berthe Lipchitz",
+    "artist": "Amedeo Modigliani\nItalian, 1884–1920",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27987.jpg"
+  },
+  {
+    "source_id": "painting_185651",
+    "title": "Triptych",
+    "artist": "Central Ethiopia\nEastern and Southern Africa",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_185651.jpg"
+  },
+  {
+    "source_id": "painting_27310",
+    "title": "The Holy Family with Saints Elizabeth and John the Baptist",
+    "artist": "Peter Paul Rubens (Flemish, 1577–1640)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27310.jpg"
+  },
+  {
+    "source_id": "painting_64729",
+    "title": "Early Morning, Tarpon Springs",
+    "artist": "George Inness (American, 1825–1894)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_64729.jpg"
+  },
+  {
+    "source_id": "painting_11434",
+    "title": "Salome with the Head of Saint John the Baptist",
+    "artist": "Guido Reni (Italian, 1575–1642)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_11434.jpg"
+  },
+  {
+    "source_id": "painting_109926",
+    "title": "Landscape: Window Overlooking the Woods",
+    "artist": "Édouard Vuillard (French, 1868-1940)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_109926.jpg"
+  },
+  {
+    "source_id": "painting_16362",
+    "title": "Friar Pedro Shoots El Maragato as His Horse Runs Off",
+    "artist": "Francisco José de Goya y Lucientes (Spanish, 1746–1828)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16362.jpg"
+  },
+  {
+    "source_id": "painting_111377",
+    "title": "For Sunday's Dinner",
+    "artist": "William Michael Harnett (American, born Ireland, 1848–1892)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111377.jpg"
+  },
+  {
+    "source_id": "painting_4758",
+    "title": "Stoke-by-Nayland",
+    "artist": "John Constable (English, 1776-1837)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4758.jpg"
+  },
+  {
+    "source_id": "painting_30709",
+    "title": "Bar-room Scene",
+    "artist": "William Sidney Mount (American, 1807–1868)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_30709.jpg"
+  },
+  {
+    "source_id": "painting_60755",
+    "title": "Landscape with the Ruins of the Castle of Egmond",
+    "artist": "Jacob van Ruisdael (Dutch, 1628/29-1682)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_60755.jpg"
+  },
+  {
+    "source_id": "painting_110663",
+    "title": "The Combat of the Giaour and Hassan",
+    "artist": "Eugène Delacroix (French, 1798–1863)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_110663.jpg"
+  },
+  {
+    "source_id": "painting_4788",
+    "title": "Lady Sarah Bunbury Sacrificing to the Graces",
+    "artist": "Sir Joshua Reynolds (English, 1723–1792)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4788.jpg"
+  },
+  {
+    "source_id": "painting_87643",
+    "title": "The Two Disciples at the Tomb",
+    "artist": "Henry Ossawa Tanner (American, 1859–1937)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_87643.jpg"
+  },
+  {
+    "source_id": "painting_49195",
+    "title": "Maharana Bhim Singh in Procession",
+    "artist": "India\nRajasthan, Mewar, Udaipur, attributed to Ghasi (active c. 1820-36)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_49195.jpg"
+  },
+  {
+    "source_id": "painting_16298",
+    "title": "Portrait of Jean Gros (recto); Coat of Arms of Jean Gros (verso)",
+    "artist": "Rogier van der Weyden (Netherlandish, c. 1399–1464)\nWorkshop of Rogier van der Weyden (Netherlandish, c. 1399–1464)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16298.jpg"
+  },
+  {
+    "source_id": "painting_87045",
+    "title": "Still Life with Geranium",
+    "artist": "Henri Matisse\nFrench, 1869–1954",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_87045.jpg"
+  },
+  {
+    "source_id": "painting_14968",
+    "title": "Mural Fragment Depicting a Maguey Bloodletting Ritual",
+    "artist": "Teotihuacan\nTlacuilapaxco apartment compound, Teotihuacán, Mexico",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14968.jpg"
+  },
+  {
+    "source_id": "painting_65916",
+    "title": "Movement",
+    "artist": "Marsden Hartley (American, 1877–1943)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_65916.jpg"
+  },
+  {
+    "source_id": "painting_59787",
+    "title": "Mrs. Daniel Hubbard (Mary Greene)",
+    "artist": "John Singleton Copley (American, 1738–1815)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_59787.jpg"
+  },
+  {
+    "source_id": "painting_43145",
+    "title": "View of Delphi with a Procession",
+    "artist": "Claude Lorrain (Claude Gellée; French, 1600-1682)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_43145.jpg"
+  },
+  {
+    "source_id": "painting_76816",
+    "title": "The Young Emperor Akbar Arrests the Insolent Shah Abu’l-Maali, Page from a Manuscript of the Akbarnama",
+    "artist": "India\nDesigned by Basawan, painted by Shankar",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_76816.jpg"
+  },
+  {
+    "source_id": "painting_4428",
+    "title": "Mère Grégoire",
+    "artist": "Gustave Courbet (French, 1819–1877)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4428.jpg"
+  },
+  {
+    "source_id": "painting_81564",
+    "title": "Husking Bee, Island of Nantucket",
+    "artist": "Eastman Johnson (American, 1824–1906)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81564.jpg"
+  },
+  {
+    "source_id": "painting_4081",
+    "title": "Gian Lodovico Madruzzo",
+    "artist": "Giovanni Battista Moroni (Italian, 1520/24–1578)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4081.jpg"
+  },
+  {
+    "source_id": "painting_8958",
+    "title": "Arrangement in Flesh Color and Brown: Portrait of Arthur Jerome Eddy",
+    "artist": "James McNeill Whistler (American, 1834–1903)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_8958.jpg"
+  },
+  {
+    "source_id": "painting_16231",
+    "title": "Processional Cross with Saint Mary Magdalene and a Blessed Hermit",
+    "artist": "Lorenzo Monaco (Italian, 1370/75–1425)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16231.jpg"
+  },
+  {
+    "source_id": "painting_76279",
+    "title": "Yang Pu Moving His Family",
+    "artist": "Artist Unknown\nChinese",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_76279.jpg"
+  },
+  {
+    "source_id": "painting_4773",
+    "title": "Isabella Wolff",
+    "artist": "Sir Thomas Lawrence (English, 1769-1830)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4773.jpg"
+  },
+  {
+    "source_id": "painting_23333",
+    "title": "Pastoral Scene",
+    "artist": "Giovanni Battista Piazzetta (Italian, 1682–1754)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_23333.jpg"
+  },
+  {
+    "source_id": "painting_146953",
+    "title": "Two Cows and a Young Bull beside a Fence in a Meadow",
+    "artist": "Paulus Potter (Dutch, 1625–1654)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_146953.jpg"
+  },
+  {
+    "source_id": "painting_93900",
+    "title": "Portrait of a Man in Costume",
+    "artist": "Jean-Honoré Fragonard (French, 1732–1806)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_93900.jpg"
+  },
+  {
+    "source_id": "painting_234781",
+    "title": "Christ Carrying the Cross",
+    "artist": "Sebastiano del Piombo (Italian, c. 1485–1547)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_234781.jpg"
+  },
+  {
+    "source_id": "painting_210511",
+    "title": "A Monumental Portrait of a Monkey",
+    "artist": "India\nRajasthan, Mewar, Udaipur, attributed to the “Stipple Master” (active c. 1692-c. 1715)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_210511.jpg"
+  },
+  {
+    "source_id": "painting_150054",
+    "title": "Elizabeth Grant Bankson Beatty (Mrs. James Beatty) and Her Daughter Susan",
+    "artist": "Joshua Johnson (American, c. 1763–after 1825)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_150054.jpg"
+  },
+  {
+    "source_id": "painting_111610",
+    "title": "The Garden of Palazzo Contarini dal Zaffo",
+    "artist": "Francesco Guardi (Italian, 1712–1793)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111610.jpg"
+  },
+  {
+    "source_id": "painting_185222",
+    "title": "Group Pilgrimage to the Jizo Nun",
+    "artist": "Ike Taiga\nJapanese, 1723-1776",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_185222.jpg"
+  },
+  {
+    "source_id": "painting_31285",
+    "title": "Portrait of Mary Adeline Williams",
+    "artist": "Thomas Eakins (American, 1844–1916)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_31285.jpg"
+  },
+  {
+    "source_id": "painting_49702",
+    "title": "Richard Bill",
+    "artist": "John Smibert (American, born Scotland, 1688–1751)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_49702.jpg"
+  },
+  {
+    "source_id": "painting_11272",
+    "title": "Maize and Cockscombs",
+    "artist": "Artist unknown\nJapanese",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_11272.jpg"
+  },
+  {
+    "source_id": "painting_56731",
+    "title": "Legends of the Yūzū Nembutsu Sect",
+    "artist": "Artist unknown\nJapanese, active 14th century",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_56731.jpg"
+  },
+  {
+    "source_id": "painting_55706",
+    "title": "Cornelius Allerton",
+    "artist": "Ammi Phillips (American, 1788–1865)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_55706.jpg"
+  },
+  {
+    "source_id": "painting_79507",
+    "title": "Pillars of the Country",
+    "artist": "Yao Shou\nChinese, 1423-1495",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_79507.jpg"
+  },
+  {
+    "source_id": "painting_142526",
+    "title": "Milarepa on Mount Kailash",
+    "artist": "Tibet",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_142526.jpg"
+  },
+  {
+    "source_id": "painting_76869",
+    "title": "Royal Horse Inspection",
+    "artist": "Iran, probably Isfahan\nAliquli Jabbadar",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_76869.jpg"
+  },
+  {
+    "source_id": "painting_210482",
+    "title": "I'timad-ud-Daula's Tomb at Agra",
+    "artist": "India\nAgra",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_210482.jpg"
+  },
+  {
+    "source_id": "painting_92975",
+    "title": "King Anushirwan and the Owls, from the Khamsa of Nizami",
+    "artist": "Iran\nTabriz",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_92975.jpg"
+  },
+  {
+    "source_id": "painting_11",
+    "title": "Self-Portrait",
+    "artist": "Walter Shirlaw (American, 1838–1909)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_11.jpg"
+  },
+  {
+    "source_id": "painting_9",
+    "title": "Interior of St. Mark's, Venice",
+    "artist": "David Dalhoff Neal (American, 1838–1915)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_9.jpg"
+  },
+  {
+    "source_id": "painting_94841",
+    "title": "The Song of the Lark",
+    "artist": "Jules Breton (French, 1827–1906)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_94841.jpg"
+  },
+  {
+    "source_id": "painting_874",
+    "title": "Landscape",
+    "artist": "Jean Charles Cazin (French, 1841–1901)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_874.jpg"
+  },
+  {
+    "source_id": "painting_863",
+    "title": "Pastoral Landscape with Ruins",
+    "artist": "Adriaen van de Velde (Dutch, 1636–1672)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_863.jpg"
+  },
+  {
+    "source_id": "painting_862",
+    "title": "Portrait of an Artist",
+    "artist": "Follower of Frans Hals (Dutch, 1582–1666)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_862.jpg"
+  },
+  {
+    "source_id": "painting_14620",
+    "title": "Cliff Walk at Pourville",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14620.jpg"
+  },
+  {
+    "source_id": "painting_87088",
+    "title": "Water Lily Pond",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_87088.jpg"
+  },
+  {
+    "source_id": "painting_898",
+    "title": "Unfinished Study of Sheep",
+    "artist": "Constant Troyon (French, 1810–1865)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_898.jpg"
+  },
+  {
+    "source_id": "painting_805",
+    "title": "Funerary Papyrus of Tayuhenutmut",
+    "artist": "Egyptian; probably Thebes (now Luxor), Egypt",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_805.jpg"
+  },
+  {
+    "source_id": "painting_138",
+    "title": "Flower Girl in Holland",
+    "artist": "George Hitchcock\nAmerican, 1850–1913",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_138.jpg"
+  },
+  {
+    "source_id": "painting_81537",
+    "title": "Bordighera",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81537.jpg"
+  },
+  {
+    "source_id": "painting_27943",
+    "title": "Mahana no atua (Day of the God)",
+    "artist": "Paul Gauguin (French, 1848–1903)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27943.jpg"
+  },
+  {
+    "source_id": "painting_14586",
+    "title": "The Poet's Garden",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14586.jpg"
+  },
+  {
+    "source_id": "painting_94840",
+    "title": "Young Woman at an Open Half-Door",
+    "artist": "Rembrandt van Rijn (Dutch, 1606–1669)\nWorkshop of Rembrandt van Rijn (Dutch, 1606–1669)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_94840.jpg"
+  },
+  {
+    "source_id": "painting_14624",
+    "title": "Stacks of Wheat (End of Day, Autumn)",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14624.jpg"
+  },
+  {
+    "source_id": "painting_25825",
+    "title": "Woman at the Piano",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_25825.jpg"
+  },
+  {
+    "source_id": "painting_886",
+    "title": "Three Little Girls",
+    "artist": "Narcisse Virgile Diaz de la Peña (French, 1807–1876)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_886.jpg"
+  },
+  {
+    "source_id": "painting_8980",
+    "title": "Landscape with Two Poplars",
+    "artist": "Vasily Kandinsky\nBorn Moscow (formerly Russian Empire, now Russia), 1866; died Neuilly-sur-Seine, France, 1944",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_8980.jpg"
+  },
+  {
+    "source_id": "painting_497",
+    "title": "A Mother Feeding her Child (The Happy Mother)",
+    "artist": "Willem van Mieris (Dutch, 1662–1747)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_497.jpg"
+  },
+  {
+    "source_id": "painting_19336",
+    "title": "The Resurrection",
+    "artist": "Cecco del Caravaggio (Francesco Boneri; Italian, 1588/90–after 1620)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_19336.jpg"
+  },
+  {
+    "source_id": "painting_28862",
+    "title": "A Peasant Woman Digging in Front of Her Cottage",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_28862.jpg"
+  },
+  {
+    "source_id": "painting_79349",
+    "title": "The Drinkers",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_79349.jpg"
+  },
+  {
+    "source_id": "painting_16564",
+    "title": "Branch of the Seine near Giverny (Mist)",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16564.jpg"
+  },
+  {
+    "source_id": "painting_109314",
+    "title": "Fishing in Spring, the Pont de Clichy (Asnières)",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_109314.jpg"
+  },
+  {
+    "source_id": "painting_81539",
+    "title": "On the Bank of the Seine, Bennecourt",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81539.jpg"
+  },
+  {
+    "source_id": "painting_561",
+    "title": "The Family Concert",
+    "artist": "Jan Steen (Dutch, 1626–1679)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_561.jpg"
+  },
+  {
+    "source_id": "painting_16549",
+    "title": "Apples and Grapes",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16549.jpg"
+  },
+  {
+    "source_id": "painting_152437",
+    "title": "Fisherman's Cottage",
+    "artist": "Harald Sohlberg\nNorwegian, 1869-1935",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_152437.jpg"
+  },
+  {
+    "source_id": "painting_16554",
+    "title": "The Artist's House at Argenteuil",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16554.jpg"
+  },
+  {
+    "source_id": "painting_895",
+    "title": "Man with Lance Riding through the Snow",
+    "artist": "Adolphe Schreyer (German, 1828–1899)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_895.jpg"
+  },
+  {
+    "source_id": "painting_61616",
+    "title": "Oil Sketch for \"A Sunday on La Grande Jatte — 1884\"",
+    "artist": "Georges Seurat (French, 1859–1891)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_61616.jpg"
+  },
+  {
+    "source_id": "painting_20199",
+    "title": "Final Study for \"Bathers at Asnières\"",
+    "artist": "Georges Seurat (French, 1859-1891)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_20199.jpg"
+  },
+  {
+    "source_id": "painting_81533",
+    "title": "The Races at Longchamp",
+    "artist": "Édouard Manet (French, 1832–1883)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81533.jpg"
+  },
+  {
+    "source_id": "painting_144467",
+    "title": "Farm near Duivendrecht",
+    "artist": "Piet Mondrian\nDutch, 1872–1944",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_144467.jpg"
+  },
+  {
+    "source_id": "painting_663",
+    "title": "Alice",
+    "artist": "William Merritt Chase (American, 1849–1916)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_663.jpg"
+  },
+  {
+    "source_id": "painting_4783",
+    "title": "Poppy Field (Giverny)",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4783.jpg"
+  },
+  {
+    "source_id": "painting_71573",
+    "title": "A Holiday",
+    "artist": "Edward Henry Potthast (American, 1857–1927)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_71573.jpg"
+  },
+  {
+    "source_id": "painting_4749",
+    "title": "Mrs. George Swinton (Elizabeth Ebsworth)",
+    "artist": "John Singer Sargent (American, 1856–1925)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4749.jpg"
+  },
+  {
+    "source_id": "painting_876",
+    "title": "October Day",
+    "artist": "Jean Charles Cazin (French, 1841–1901)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_876.jpg"
+  },
+  {
+    "source_id": "painting_27949",
+    "title": "Madame Roulin Rocking the Cradle (La berceuse)",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27949.jpg"
+  },
+  {
+    "source_id": "painting_14556",
+    "title": "Auvers, Panoramic View",
+    "artist": "Paul Cezanne (French, 1839–1906)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14556.jpg"
+  },
+  {
+    "source_id": "painting_111656",
+    "title": "Pardon in Brittany",
+    "artist": "Gaston La Touche (French, 1854–1913)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_111656.jpg"
+  },
+  {
+    "source_id": "painting_16584",
+    "title": "Houses of Parliament, London",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16584.jpg"
+  },
+  {
+    "source_id": "painting_20545",
+    "title": "Rocks at Port-Goulphar, Belle-Île",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_20545.jpg"
+  },
+  {
+    "source_id": "painting_44742",
+    "title": "Are They Thinking about the Grape? (Pensent-ils au raisin?)",
+    "artist": "François Boucher (French, 1703–1770)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_44742.jpg"
+  },
+  {
+    "source_id": "painting_16544",
+    "title": "Charing Cross Bridge, London",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16544.jpg"
+  },
+  {
+    "source_id": "painting_81555",
+    "title": "Lunch at the Restaurant Fournaise (The Rowers' Lunch)",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81555.jpg"
+  },
+  {
+    "source_id": "painting_66042",
+    "title": "Trompe-l'Oeil Still Life with a Flower Garland and a Curtain",
+    "artist": "Adriaen van der Spelt (Dutch, 1630–1673)\nFrans van Mieris (Dutch, 1635–1681)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_66042.jpg"
+  },
+  {
+    "source_id": "painting_889",
+    "title": "Barks Fleeing Before the Storm",
+    "artist": "Jules Dupré (French, 1811–1889)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_889.jpg"
+  },
+  {
+    "source_id": "painting_27954",
+    "title": "Terrace and Observation Deck at the Moulin de Blute-Fin, Montmartre",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_27954.jpg"
+  },
+  {
+    "source_id": "painting_149778",
+    "title": "Allegory of Peace and War",
+    "artist": "Pompeo Girolamo Batoni (Italian, 1708–1787)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_149778.jpg"
+  },
+  {
+    "source_id": "painting_103139",
+    "title": "Waterloo Bridge, Gray Weather",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_103139.jpg"
+  },
+  {
+    "source_id": "painting_15705",
+    "title": "Resting",
+    "artist": "Antonio Mancini (Italian, 1852–1930)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_15705.jpg"
+  },
+  {
+    "source_id": "painting_64957",
+    "title": "Grapes, Lemons, Pears, and Apples",
+    "artist": "Vincent van Gogh (Dutch, 1853–1890)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_64957.jpg"
+  },
+  {
+    "source_id": "painting_97933",
+    "title": "Water Lily Pond",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_97933.jpg"
+  },
+  {
+    "source_id": "painting_883",
+    "title": "Wounded Lioness",
+    "artist": "Pierre Andrieu (French, 1821-1892)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_883.jpg"
+  },
+  {
+    "source_id": "painting_4887",
+    "title": "Irises",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_4887.jpg"
+  },
+  {
+    "source_id": "painting_867",
+    "title": "The Guardhouse",
+    "artist": "David Teniers the Younger (Flemish, 1610-1690)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_867.jpg"
+  },
+  {
+    "source_id": "painting_20701",
+    "title": "Waterloo Bridge, Sunlight Effect",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_20701.jpg"
+  },
+  {
+    "source_id": "painting_15716",
+    "title": "Saint Christopher Meets Satan; Saint Christopher before the King of Lycia",
+    "artist": "Martín de Soria (Spanish, active 1449–87)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_15716.jpg"
+  },
+  {
+    "source_id": "painting_2166",
+    "title": "The Wedding at Cana",
+    "artist": "Giuseppe Maria Crespi (Italian, 1665–1747)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_2166.jpg"
+  },
+  {
+    "source_id": "painting_13487",
+    "title": "Young Spartan Girls Challenging Boys",
+    "artist": "Edgar Degas (French, 1834–1917)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_13487.jpg"
+  },
+  {
+    "source_id": "painting_14664",
+    "title": "Moulin de la Galette",
+    "artist": "Henri de Toulouse-Lautrec (French, 1864–1901)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_14664.jpg"
+  },
+  {
+    "source_id": "painting_65821",
+    "title": "Composition (No. 1) Gray-Red",
+    "artist": "Piet Mondrian\nDutch, 1872–1944",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_65821.jpg"
+  },
+  {
+    "source_id": "painting_16617",
+    "title": "Chrysanthemums",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_16617.jpg"
+  },
+  {
+    "source_id": "painting_884",
+    "title": "Tiger Resting",
+    "artist": "Pierre Andrieu (French, 1821-1892)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_884.jpg"
+  },
+  {
+    "source_id": "painting_80530",
+    "title": "Virgin and Child with an Angel",
+    "artist": "Sandro Botticelli (Italian, 1444/45–1510)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_80530.jpg"
+  },
+  {
+    "source_id": "painting_81545",
+    "title": "Stacks of Wheat (Sunset, Snow Effect)",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81545.jpg"
+  },
+  {
+    "source_id": "painting_885",
+    "title": "A Mounted Officer",
+    "artist": "Jean Baptiste Edouard Detaille (French, 1848–1912)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_885.jpg"
+  },
+  {
+    "source_id": "painting_81557",
+    "title": "Seascape",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_81557.jpg"
+  },
+  {
+    "source_id": "painting_95654",
+    "title": "Near the Lake",
+    "artist": "Pierre-Auguste Renoir (French, 1841–1919)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_95654.jpg"
+  },
+  {
+    "source_id": "painting_25740",
+    "title": "Scenes from the Life of Saint John the Baptist",
+    "artist": "Bartolomeo di Giovanni (Italian, active c. 1465-1501)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_25740.jpg"
+  },
+  {
+    "source_id": "painting_887",
+    "title": "Landscape with Figures",
+    "artist": "Narcisse Virgile Diaz de la Peña (French, 1807–1876)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_887.jpg"
+  },
+  {
+    "source_id": "painting_65509",
+    "title": "The Feast in the House of Simon",
+    "artist": "El Greco (Doménikos Theotokópoulos; Greek, active in Spain, 1541–1614)\nWorkshop of El Greco (Doménikos Theotokópoulos; Greek, active in Spain, 1541–1614)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_65509.jpg"
+  },
+  {
+    "source_id": "painting_9021",
+    "title": "The Bewitched Mill",
+    "artist": "Franz Marc\nGerman, 1880–1916",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_9021.jpg"
+  },
+  {
+    "source_id": "painting_64920",
+    "title": "Tarquin and Lucretia",
+    "artist": "Tintoretto (Jacopo Robusti; Italian, 1518-1594)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_64920.jpg"
+  },
+  {
+    "source_id": "painting_86998",
+    "title": "Sandvika, Norway",
+    "artist": "Claude Monet (French, 1840–1926)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_86998.jpg"
+  },
+  {
+    "source_id": "painting_110673",
+    "title": "Mater Dolorosa (Sorrowing Virgin)",
+    "artist": "Workshop of Dieric Bouts (Netherlandish, 1415–1475)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_110673.jpg"
+  },
+  {
+    "source_id": "painting_153799",
+    "title": "Woman Bathing Her Feet in a Brook",
+    "artist": "Camille Pissarro (French, 1830–1903)",
+    "category": "painting",
+    "image_path": "dataset/painting/painting_153799.jpg"
+  },
+  {
+    "source_id": "photo_145681",
+    "title": "Frederick Douglass",
+    "artist": "Samuel J. Miller\nAmerican, 1822–1888",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_145681.jpg"
+  },
+  {
+    "source_id": "photo_66434",
+    "title": "Georgia O'Keeffe—Hands and Thimble",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66434.jpg"
+  },
+  {
+    "source_id": "photo_63554",
+    "title": "Big River, from the Rancherie, Mendocino, California",
+    "artist": "Carleton E. Watkins\nAmerican, 1829-1916",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_63554.jpg"
+  },
+  {
+    "source_id": "photo_38930",
+    "title": "Two Plant Specimens",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_38930.jpg"
+  },
+  {
+    "source_id": "photo_157056",
+    "title": "Mrs. Herbert Duckworth",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_157056.jpg"
+  },
+  {
+    "source_id": "photo_18075",
+    "title": "The cannon 'Mons Meg' at Edinburgh Castle, and a private in the 2nd battalion of Royal Scots who garrisoned the Castle in 1846",
+    "artist": "David Octavius Hill (Scottish, 1802–1870) and\nRobert Adamson (Scottish, 1821–1848)",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_18075.jpg"
+  },
+  {
+    "source_id": "photo_29230",
+    "title": "Julia Jackson",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_29230.jpg"
+  },
+  {
+    "source_id": "photo_66489",
+    "title": "Georgia O'Keeffe—Torso",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66489.jpg"
+  },
+  {
+    "source_id": "photo_11344",
+    "title": "Sadie Pfeifer, a Cotton Mill Spinner, Lancaster, South Carolina",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11344.jpg"
+  },
+  {
+    "source_id": "photo_11343",
+    "title": "Italian Family, Chicago",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11343.jpg"
+  },
+  {
+    "source_id": "photo_126479",
+    "title": "Brig on the Water",
+    "artist": "Gustave Le Gray\nFrench, 1820–1884",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_126479.jpg"
+  },
+  {
+    "source_id": "photo_66303",
+    "title": "The Hand of Man",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66303.jpg"
+  },
+  {
+    "source_id": "photo_66424",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66424.jpg"
+  },
+  {
+    "source_id": "photo_66284",
+    "title": "Sun Rays—Paula, Berlin",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66284.jpg"
+  },
+  {
+    "source_id": "photo_66394",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66394.jpg"
+  },
+  {
+    "source_id": "photo_185495",
+    "title": "The Madame B Album",
+    "artist": "Marie-Blanche Hennelle Fournier\nFrench, 1831–1906",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_185495.jpg"
+  },
+  {
+    "source_id": "photo_69816",
+    "title": "Margaret Frances Langton Clarke",
+    "artist": "Lewis Carroll (Reverend Charles Lutwidge Dodgson)\nEnglish, 1832–1898",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_69816.jpg"
+  },
+  {
+    "source_id": "photo_66315",
+    "title": "The Flatiron",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66315.jpg"
+  },
+  {
+    "source_id": "photo_66275",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66275.jpg"
+  },
+  {
+    "source_id": "photo_11330",
+    "title": "Dannie Mercurio, 150 Schottes Alley, Washington D.C.",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11330.jpg"
+  },
+  {
+    "source_id": "photo_66435",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66435.jpg"
+  },
+  {
+    "source_id": "photo_88584",
+    "title": "Penny Picture Display, Savannah",
+    "artist": "Walker Evans\nAmerican, 1903–1975",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_88584.jpg"
+  },
+  {
+    "source_id": "photo_66702",
+    "title": "Hortensia",
+    "artist": "Frank Eugene\nAmerican, 1865–1936",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66702.jpg"
+  },
+  {
+    "source_id": "photo_11345",
+    "title": "Playground in a Mill Village (Playground in a Tenement Alley), Boston",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11345.jpg"
+  },
+  {
+    "source_id": "photo_92202",
+    "title": "Le Geant, Champ de Mars",
+    "artist": "Nadar (Gaspard Félix Tournachon)\nFrench, 1820–1910",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_92202.jpg"
+  },
+  {
+    "source_id": "photo_66296",
+    "title": "A Wet Day on the Boulevard, Paris",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66296.jpg"
+  },
+  {
+    "source_id": "photo_66278",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66278.jpg"
+  },
+  {
+    "source_id": "photo_11351",
+    "title": "Chicago Slums",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11351.jpg"
+  },
+  {
+    "source_id": "photo_66269",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66269.jpg"
+  },
+  {
+    "source_id": "photo_18089",
+    "title": "Anne Thackeray Ritchie",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_18089.jpg"
+  },
+  {
+    "source_id": "photo_66340",
+    "title": "Georgia Engelhard",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66340.jpg"
+  },
+  {
+    "source_id": "photo_60079",
+    "title": "The Portal of Saint Ursinus at Bourges, rue du Vieux Poirier",
+    "artist": "Bisson Frères (Louis-Auguste Bisson, French, 1814–1876 and\nAuguste-Rosalie Bisson, French, 1826–1900)",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_60079.jpg"
+  },
+  {
+    "source_id": "photo_11337",
+    "title": "Slovak Steel Worker in the Pittsburgh Region Relaxes after Supper",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11337.jpg"
+  },
+  {
+    "source_id": "photo_66472",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66472.jpg"
+  },
+  {
+    "source_id": "photo_66272",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66272.jpg"
+  },
+  {
+    "source_id": "photo_205408",
+    "title": "The Day's Orders (L'Ordre du Jour)",
+    "artist": "Camille Silvy\nFrench, 1834-1910",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_205408.jpg"
+  },
+  {
+    "source_id": "photo_11332",
+    "title": "Untitled",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11332.jpg"
+  },
+  {
+    "source_id": "photo_66739",
+    "title": "The Steerage",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66739.jpg"
+  },
+  {
+    "source_id": "photo_66258",
+    "title": "An Icy Night, New York",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66258.jpg"
+  },
+  {
+    "source_id": "photo_55394",
+    "title": "Joueur d'orgue (Organ Player)",
+    "artist": "Jean-Eugène-Auguste Atget\nFrench, 1857–1927",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_55394.jpg"
+  },
+  {
+    "source_id": "photo_66567",
+    "title": "From My Window at An American Place, North",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66567.jpg"
+  },
+  {
+    "source_id": "photo_66261",
+    "title": "The Net Mender",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66261.jpg"
+  },
+  {
+    "source_id": "photo_11334",
+    "title": "Men With Dog Sitting On Bench In Front Of General Store",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11334.jpg"
+  },
+  {
+    "source_id": "photo_11336",
+    "title": "Negro Alley Housing Whites, Washington, D.C.",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11336.jpg"
+  },
+  {
+    "source_id": "photo_11347",
+    "title": "A Madonna of the Tenements",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11347.jpg"
+  },
+  {
+    "source_id": "photo_195560",
+    "title": "Animal Locomotion, Plate 758",
+    "artist": "Eadweard Muybridge\nEnglish, active United States, 1830–1904",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_195560.jpg"
+  },
+  {
+    "source_id": "photo_11346",
+    "title": "Little Mother, Pittsburgh",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11346.jpg"
+  },
+  {
+    "source_id": "photo_11331",
+    "title": "Little Girl Standing At Entrance To A Gallery",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11331.jpg"
+  },
+  {
+    "source_id": "photo_66453",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66453.jpg"
+  },
+  {
+    "source_id": "photo_105101",
+    "title": "First View of the Yosemite Valley from the Mariposa Trail",
+    "artist": "Carleton E. Watkins\nAmerican, 1829-1916",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_105101.jpg"
+  },
+  {
+    "source_id": "photo_196296",
+    "title": "Field Where General Reynolds Fell, Gettysburg",
+    "artist": "Timothy O'Sullivan \nAmerican, born Ireland, 1840–1882",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_196296.jpg"
+  },
+  {
+    "source_id": "photo_11340",
+    "title": "Fresh Air for the Baby, New York East Side",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11340.jpg"
+  },
+  {
+    "source_id": "photo_11350",
+    "title": "At Home, Pittsburgh",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11350.jpg"
+  },
+  {
+    "source_id": "photo_23347",
+    "title": "Italian Family Seeking Lost Baggage, Ellis Island",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23347.jpg"
+  },
+  {
+    "source_id": "photo_123407",
+    "title": "The Valley of the Shadow of Death",
+    "artist": "Roger Fenton\nEnglish, 1819–1869",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_123407.jpg"
+  },
+  {
+    "source_id": "photo_66327",
+    "title": "John Marin",
+    "artist": "Alfred Stieglitz (American, 1864–1946) and Edward Steichen (American, born Luxembourg, 1879–1973)\nprinted by Alfred Stieglitz (American, 1864–1946)",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66327.jpg"
+  },
+  {
+    "source_id": "photo_11289",
+    "title": "Geographical & Geological Explorations & Surveys West of the 100th Meridian",
+    "artist": "Timothy O'Sullivan\nAmerican, born Ireland, 1840–1882",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11289.jpg"
+  },
+  {
+    "source_id": "photo_140416",
+    "title": "Ancient Ruins in the Cañon de Chelle, N.M. In a niche 50 feet above present Cañon bed.",
+    "artist": "Timothy O'Sullivan\nAmerican, born Ireland, 1840–1882",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_140416.jpg"
+  },
+  {
+    "source_id": "photo_66880",
+    "title": "A Venetian Canal",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946\nPublisher: R. H. Russell\nAmerican, Unknown",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66880.jpg"
+  },
+  {
+    "source_id": "photo_66469",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66469.jpg"
+  },
+  {
+    "source_id": "photo_11278",
+    "title": "Untitled",
+    "artist": "Artist unknown\nProbably American, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11278.jpg"
+  },
+  {
+    "source_id": "photo_103529",
+    "title": "Blessed Art Thou Among Women, from \"American Pictorial Photography, Series II\" (1901); edition 34/150",
+    "artist": "Gertrude Käsebier\nAmerican, 1852–1934",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_103529.jpg"
+  },
+  {
+    "source_id": "photo_181558",
+    "title": "Rue de la Montagne-Sainte-Geneviève near the Intersection of Rue LaPlace (Rue de la Montagne-Sainte-Geneviève prés de carrefour de la rue LaPlace)",
+    "artist": "Charles Marville\nFrench, 1813–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_181558.jpg"
+  },
+  {
+    "source_id": "photo_23336",
+    "title": "Sadie Pfeifer, a Cotton Mill Spinner, Lancaster, South Carolina",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23336.jpg"
+  },
+  {
+    "source_id": "photo_20654",
+    "title": "A Study of the Beatrice Cenci",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_20654.jpg"
+  },
+  {
+    "source_id": "photo_66438",
+    "title": "Georgia O'Keeffe - Feet",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66438.jpg"
+  },
+  {
+    "source_id": "photo_126485",
+    "title": "Cloudy Sky, Mediterranean Sea",
+    "artist": "Gustave Le Gray\nFrench, 1820–1884",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_126485.jpg"
+  },
+  {
+    "source_id": "photo_144320",
+    "title": "Ibsamboul, Colosse Médial (Enfoui) du Spéos de Phrè Nubie, Palestine et Syrie, plate 106 from the album \"Egypte, Nubie, Palestine et Syrie\" (1852)",
+    "artist": "Maxime Du Camp \nFrench, 1822–1894",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_144320.jpg"
+  },
+  {
+    "source_id": "photo_66889",
+    "title": "A Wet Day on the Boulevard, Paris",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946\nPublisher: R. H. Russell\nAmerican, Unknown",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66889.jpg"
+  },
+  {
+    "source_id": "photo_27047",
+    "title": "\"A Scene in York\" - York Minster from Lop Lane",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_27047.jpg"
+  },
+  {
+    "source_id": "photo_66746",
+    "title": "Spring Showers",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66746.jpg"
+  },
+  {
+    "source_id": "photo_66286",
+    "title": "A Street in Sterzing, The Tyrol",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66286.jpg"
+  },
+  {
+    "source_id": "photo_66267",
+    "title": "November Days",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66267.jpg"
+  },
+  {
+    "source_id": "photo_66427",
+    "title": "Georgia O'Keeffe—Hand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66427.jpg"
+  },
+  {
+    "source_id": "photo_18081",
+    "title": "Peasant Father and His Son",
+    "artist": "Armand-Hippolyte-Louis Fizeau\nFrench, 1819–1896",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_18081.jpg"
+  },
+  {
+    "source_id": "photo_11283",
+    "title": "Mosquée près de Bab-el-Saïda, Le Kaire, plate 2 from the album \"Egypte, Nubie, Palestine et Syrie,\" (1852)",
+    "artist": "Maxime Du Camp \nFrench, 1822–1894",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11283.jpg"
+  },
+  {
+    "source_id": "photo_66590",
+    "title": "Equivalent, Spiritual America",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66590.jpg"
+  },
+  {
+    "source_id": "photo_49356",
+    "title": "Abraham Lincoln, Springfield, Illinois",
+    "artist": "Alexander Hesler (American, born Canada, 1823–1895)\nprinted by George B. Ayers (American, 1829–1905)",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_49356.jpg"
+  },
+  {
+    "source_id": "photo_66476",
+    "title": "Georgia O'Keeffe - Hands and Horse Skull",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66476.jpg"
+  },
+  {
+    "source_id": "photo_47094",
+    "title": "Newsies at Skeeter Branch, St. Louis, Missouri, 11:00 a.m.",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_47094.jpg"
+  },
+  {
+    "source_id": "photo_66402",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66402.jpg"
+  },
+  {
+    "source_id": "photo_123632",
+    "title": "Chartres Cathedral, West Facade; Royal Portal, Central Bay",
+    "artist": "Bisson Frères (Louis-Auguste Bisson, French, 1814–1876 and\nAuguste-Rosalie Bisson, French, 1826–1900)",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_123632.jpg"
+  },
+  {
+    "source_id": "photo_59281",
+    "title": "Untitled (Chicago after the Fire)",
+    "artist": "Attributed to George N. Barnard\nAmerican, 1819–1902",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_59281.jpg"
+  },
+  {
+    "source_id": "photo_196395",
+    "title": "Home of a Rebel Sharpshooter, Gettysburg",
+    "artist": "Alexander Gardner\nAmerican, born Scotland, 1821–1882",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_196395.jpg"
+  },
+  {
+    "source_id": "photo_93437",
+    "title": "Italian Family Seeking Lost Baggage, Ellis Island",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_93437.jpg"
+  },
+  {
+    "source_id": "photo_92231",
+    "title": "Montmartre",
+    "artist": "Artist unknown \nEuropean, active 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_92231.jpg"
+  },
+  {
+    "source_id": "photo_11287",
+    "title": "Portrait, Turkish Summer Costume",
+    "artist": "Francis Frith \nEnglish, 1822–1898",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11287.jpg"
+  },
+  {
+    "source_id": "photo_23322",
+    "title": "Rural Scene In Central Maine, Many Oxen Are Still Used",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23322.jpg"
+  },
+  {
+    "source_id": "photo_11965",
+    "title": "Mary Underwood, Olive Underwood and Susan Underwood",
+    "artist": "Artist unknown\nAmerican, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11965.jpg"
+  },
+  {
+    "source_id": "photo_43908",
+    "title": "The Manger",
+    "artist": "Gertrude Käsebier\nAmerican, 1852–1934",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_43908.jpg"
+  },
+  {
+    "source_id": "photo_66321",
+    "title": "From the Back-Window \"291\"",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66321.jpg"
+  },
+  {
+    "source_id": "photo_66309",
+    "title": "The Steerage",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66309.jpg"
+  },
+  {
+    "source_id": "photo_66457",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66457.jpg"
+  },
+  {
+    "source_id": "photo_66718",
+    "title": "The Street, Fifth Avenue",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66718.jpg"
+  },
+  {
+    "source_id": "photo_66429",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66429.jpg"
+  },
+  {
+    "source_id": "photo_188835",
+    "title": "Untitled",
+    "artist": "Édouard Baldus\nFrench, born Germany, 1813–1889",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_188835.jpg"
+  },
+  {
+    "source_id": "photo_92203",
+    "title": "Le Neptune, Place Saint-Pierre à Montmartre",
+    "artist": "Nadar (Gaspard Félix Tournachon)\nFrench, 1820–1910",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_92203.jpg"
+  },
+  {
+    "source_id": "photo_39038",
+    "title": "Some Account of the Art of Photogenic Drawing, or the Process by which Natural Objects May Be Made to Delineate Themselves without the Aid of the Artist's Pencil",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_39038.jpg"
+  },
+  {
+    "source_id": "photo_23334",
+    "title": "A View Of Workers In Ewen Breaker Of Pennsylvania Coal Company",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23334.jpg"
+  },
+  {
+    "source_id": "photo_66564",
+    "title": "New York from the Shelton",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66564.jpg"
+  },
+  {
+    "source_id": "photo_103511",
+    "title": "Beauty is Truth, Truth Beauty, No. 1 from the portfolio \"American Pictorial Photography, Series I\" (1899); edition 146/150",
+    "artist": "F. Holland Day\nAmerican, 1864-1933",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_103511.jpg"
+  },
+  {
+    "source_id": "photo_66356",
+    "title": "John Marin",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66356.jpg"
+  },
+  {
+    "source_id": "photo_66526",
+    "title": "The Dancing Trees",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66526.jpg"
+  },
+  {
+    "source_id": "photo_11276",
+    "title": "Untitled",
+    "artist": "Artist unknown\n19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11276.jpg"
+  },
+  {
+    "source_id": "photo_210676",
+    "title": "Plaster Cast of Body, Pompeii",
+    "artist": "Giorgio Sommer\nItalian, 1834–1914",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_210676.jpg"
+  },
+  {
+    "source_id": "photo_147149",
+    "title": "Degree of Ossification of a Five-Month-Old Fetus (Degré d'ossification d'un Foetus de cinq mois)",
+    "artist": "Léon Tissier \nFrench, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_147149.jpg"
+  },
+  {
+    "source_id": "photo_66351",
+    "title": "Dorothy True",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66351.jpg"
+  },
+  {
+    "source_id": "photo_97328",
+    "title": "Tombeau de la chrétienne. Vue du côté nord. (Tomb of the Christian Woman. View of the North Side.)",
+    "artist": "John Beasley Greene\nAmerican, born France, 1832–1856",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_97328.jpg"
+  },
+  {
+    "source_id": "photo_66459",
+    "title": "Georgia O'Keeffe—Hands",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66459.jpg"
+  },
+  {
+    "source_id": "photo_48431",
+    "title": "Spotted Fawn, Cheyenne bride",
+    "artist": "Laton Alton Huffman\nAmerican, 1854–1931",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_48431.jpg"
+  },
+  {
+    "source_id": "photo_23019",
+    "title": "Firenze, via Nazionale",
+    "artist": "Artist unknown\nItalian, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23019.jpg"
+  },
+  {
+    "source_id": "photo_11279",
+    "title": "Untitled (Unidentified Woman)",
+    "artist": "Artist unknown\nBritish, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11279.jpg"
+  },
+  {
+    "source_id": "photo_77269",
+    "title": "Kitty Stieglitz",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_77269.jpg"
+  },
+  {
+    "source_id": "photo_66559",
+    "title": "From My Window at the Shelton, West",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66559.jpg"
+  },
+  {
+    "source_id": "photo_39020",
+    "title": "Bust of Patroclus",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_39020.jpg"
+  },
+  {
+    "source_id": "photo_136861",
+    "title": "Alfred, Lord Tennyson (Dirty Monk)",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_136861.jpg"
+  },
+  {
+    "source_id": "photo_124651",
+    "title": "A Wet Day on the Boulevard, Paris",
+    "artist": "Alfred Stieglitz\nAmerican, 1864-1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_124651.jpg"
+  },
+  {
+    "source_id": "photo_66342",
+    "title": "Arthur G. Dove",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66342.jpg"
+  },
+  {
+    "source_id": "photo_66570",
+    "title": "From My Window at An American Place, North",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66570.jpg"
+  },
+  {
+    "source_id": "photo_66226",
+    "title": "La Cigale",
+    "artist": "Frank Eugene\nAmerican, 1865–1936",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66226.jpg"
+  },
+  {
+    "source_id": "photo_70742",
+    "title": "Marchand abat-jours",
+    "artist": "Jean-Eugène-Auguste Atget\nFrench, 1857–1927",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_70742.jpg"
+  },
+  {
+    "source_id": "photo_66486",
+    "title": "Georgia O'Keeffe—Neck",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66486.jpg"
+  },
+  {
+    "source_id": "photo_66317",
+    "title": "From Room \"3003\" - The Shelton, New York, Looking Northeast",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66317.jpg"
+  },
+  {
+    "source_id": "photo_153981",
+    "title": "A Harvest of Death, Gettysburg, Pennsylvania",
+    "artist": "Timothy O'Sullivan \nAmerican, born Ireland, 1840–1882",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_153981.jpg"
+  },
+  {
+    "source_id": "photo_50176",
+    "title": "Gustave Doré",
+    "artist": "Nadar (Gaspard Félix Tournachon)\nFrench, 1820–1910",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_50176.jpg"
+  },
+  {
+    "source_id": "photo_66312",
+    "title": "The Terminal",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66312.jpg"
+  },
+  {
+    "source_id": "photo_145558",
+    "title": "Ruins in Charleston, S.C.",
+    "artist": "George N. Barnard\nAmerican, 1819–1902",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_145558.jpg"
+  },
+  {
+    "source_id": "photo_11967",
+    "title": "Abby Frances Snow, 2 1/2 years old",
+    "artist": "Artist unknown\nAmerican, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11967.jpg"
+  },
+  {
+    "source_id": "photo_29203",
+    "title": "Mrs. Herbert Duckworth with Florence Fisher, George Duckworth, and Herbert Fisher",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_29203.jpg"
+  },
+  {
+    "source_id": "photo_11290",
+    "title": "Geographical Explorations and Surveys West of the 100th Meridian",
+    "artist": "Timothy O'Sullivan (American, born Ireland, 1840–1882)\ncommissioned by George Wheeler for the War Department, Corps of Engineers, U.S. Army",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11290.jpg"
+  },
+  {
+    "source_id": "photo_66535",
+    "title": "Music - A Sequence of Ten Cloud Photographs, No. II",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66535.jpg"
+  },
+  {
+    "source_id": "photo_66515",
+    "title": "First Snow and the Little House",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66515.jpg"
+  },
+  {
+    "source_id": "photo_66405",
+    "title": "Rainbow",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66405.jpg"
+  },
+  {
+    "source_id": "photo_143463",
+    "title": "A Burial Party, Cold Harbor, Virginia, pl. 94 from the album \"Gardner's Photographic Sketch Book of the War, Volume II\" (1866)",
+    "artist": "John Reekie \nAmerican, active 1861–1865",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_143463.jpg"
+  },
+  {
+    "source_id": "photo_66420",
+    "title": "Dorothy Norman",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66420.jpg"
+  },
+  {
+    "source_id": "photo_66264",
+    "title": "Mid Snow and Ice",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66264.jpg"
+  },
+  {
+    "source_id": "photo_74800",
+    "title": "Interior of Le Géant Inflating",
+    "artist": "Nadar (Gaspard Félix Tournachon)\nFrench, 1820–1910",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_74800.jpg"
+  },
+  {
+    "source_id": "photo_66561",
+    "title": "From My Window at the Shelton, West",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66561.jpg"
+  },
+  {
+    "source_id": "photo_118150",
+    "title": "Julia Jackson (\"Saint Julia\", \"My Niece Julia\", \"My Favorite Picture\")",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_118150.jpg"
+  },
+  {
+    "source_id": "photo_66319",
+    "title": "From the Back-Window \"291\" Snow-Covered Tree, Back-Yard",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66319.jpg"
+  },
+  {
+    "source_id": "photo_50718",
+    "title": "Carolling",
+    "artist": "Henry Peach Robinson\nEnglish, 1830–1901",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_50718.jpg"
+  },
+  {
+    "source_id": "photo_196400",
+    "title": "What Do I Want, John Henry?",
+    "artist": "Alexander Gardner\nAmerican, born Scotland, 1821–1882",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_196400.jpg"
+  },
+  {
+    "source_id": "photo_66479",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66479.jpg"
+  },
+  {
+    "source_id": "photo_23793",
+    "title": "Rue Cambon",
+    "artist": "Hippolyte Bayard\nFrench, 1801–1887",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23793.jpg"
+  },
+  {
+    "source_id": "photo_23331",
+    "title": "\"Follow The Gleam\", Welsh Miner in Pa. Coal Mine A Mile From Daylight",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23331.jpg"
+  },
+  {
+    "source_id": "photo_34840",
+    "title": "Untitled (Ceylon)",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_34840.jpg"
+  },
+  {
+    "source_id": "photo_12510",
+    "title": "Untitled (Victorian Album)",
+    "artist": "Artist unknown\nEnglish, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_12510.jpg"
+  },
+  {
+    "source_id": "photo_66387",
+    "title": "Hedwig Stieglitz",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66387.jpg"
+  },
+  {
+    "source_id": "photo_66703",
+    "title": "Brigitta",
+    "artist": "Frank Eugene\nAmerican, 1865–1936",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66703.jpg"
+  },
+  {
+    "source_id": "photo_143449",
+    "title": "Jean-Baptiste Alphonse Karr (French critic, journalist, and novelist, 1808-1890)",
+    "artist": "Antoine Samuel Adam-Salomon\nFrench, 1811–1881",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_143449.jpg"
+  },
+  {
+    "source_id": "photo_36848",
+    "title": "The Great Wave, Sète",
+    "artist": "Gustave Le Gray\nFrench, 1820–1884",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_36848.jpg"
+  },
+  {
+    "source_id": "photo_66397",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66397.jpg"
+  },
+  {
+    "source_id": "photo_215529",
+    "title": "\"Caney\" the Clown",
+    "artist": "John Thomson\nScottish, 1837–1921",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_215529.jpg"
+  },
+  {
+    "source_id": "photo_66742",
+    "title": "The Terminal",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66742.jpg"
+  },
+  {
+    "source_id": "photo_14325",
+    "title": "The Neopolitan",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_14325.jpg"
+  },
+  {
+    "source_id": "photo_23355",
+    "title": "Child Labor on the Farm",
+    "artist": "Lewis Wickes Hine\nAmerican, 1874–1940",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23355.jpg"
+  },
+  {
+    "source_id": "photo_66492",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66492.jpg"
+  },
+  {
+    "source_id": "photo_23022",
+    "title": "Church of St. Peter's (Roma, Chiesa di San Pietro)",
+    "artist": "James Anderson, Jr.\nEnglish, 1813–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23022.jpg"
+  },
+  {
+    "source_id": "photo_66350",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66350.jpg"
+  },
+  {
+    "source_id": "photo_66330",
+    "title": "Arthur G. Dove",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66330.jpg"
+  },
+  {
+    "source_id": "photo_51521",
+    "title": "The Home and Haunts of Shakespeare",
+    "artist": "James Leon Williams (American, 1852–1920)\npublished by Charles Scribner's Sons (American, founded 19th century)",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_51521.jpg"
+  },
+  {
+    "source_id": "photo_152666",
+    "title": "Landscape, Switzerland",
+    "artist": "Adolphe Braun\nFrench, 1811–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_152666.jpg"
+  },
+  {
+    "source_id": "photo_210783",
+    "title": "Navajo Brave and his Mother. The Navajo were formerly a warlike tribe until subdued by U.S. Troops, in 1859-60. Many of them now have fine flocks, and herds of horses, sheeps and goats, No. 29 from the series \"Geographical Explorations and Surveys West of the 100th Meridian\"",
+    "artist": "Timothy O'Sullivan (American, born Ireland, 1840–1882)\ncommissioned by George Wheeler for the War Department, Corps of Engineers, U.S. Army",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_210783.jpg"
+  },
+  {
+    "source_id": "photo_66574",
+    "title": "From My Window at An American Place, North",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66574.jpg"
+  },
+  {
+    "source_id": "photo_125577",
+    "title": "Untitled (Fern Study), c. 1850, from the Hatton Fern Album",
+    "artist": "Anonymous\nEnglish, 19th Century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_125577.jpg"
+  },
+  {
+    "source_id": "photo_126336",
+    "title": "Captain Verschoyle, Grenadier Guards (an Early Photographer), Taken at the Crimea",
+    "artist": "Roger Fenton\nEnglish, 1819–1869",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_126336.jpg"
+  },
+  {
+    "source_id": "photo_66417",
+    "title": "Dorothy Norman",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66417.jpg"
+  },
+  {
+    "source_id": "photo_92201",
+    "title": "Édouard Manet (French painter, 1832-1883)",
+    "artist": "Nadar (Gaspard Félix Tournachon)\nFrench, 1820–1910",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_92201.jpg"
+  },
+  {
+    "source_id": "photo_66414",
+    "title": "Dualities - Dorothy Norman",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66414.jpg"
+  },
+  {
+    "source_id": "photo_66545",
+    "title": "Barn—Lake George",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66545.jpg"
+  },
+  {
+    "source_id": "photo_66443",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66443.jpg"
+  },
+  {
+    "source_id": "photo_27057",
+    "title": "Nelson's Column under Construction, Trafalgar Square, London",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_27057.jpg"
+  },
+  {
+    "source_id": "photo_181557",
+    "title": "Rue Chartière (impasse Chartière) de la rue de Reims",
+    "artist": "Charles Marville\nFrench, 1813–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_181557.jpg"
+  },
+  {
+    "source_id": "photo_66587",
+    "title": "Equivalent",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66587.jpg"
+  },
+  {
+    "source_id": "photo_66392",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66392.jpg"
+  },
+  {
+    "source_id": "photo_66376",
+    "title": "Gable and Apples",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66376.jpg"
+  },
+  {
+    "source_id": "photo_20338",
+    "title": "Aileen Flannery",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_20338.jpg"
+  },
+  {
+    "source_id": "photo_120501",
+    "title": "Kitty Stieglitz",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_120501.jpg"
+  },
+  {
+    "source_id": "photo_34883",
+    "title": "Mrs. Craik Holding Cat",
+    "artist": "Attributed to Benjamin Mulock (English, 1829–1863)\nEnglish, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_34883.jpg"
+  },
+  {
+    "source_id": "photo_66730",
+    "title": "Two Towers, New York",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66730.jpg"
+  },
+  {
+    "source_id": "photo_66749",
+    "title": "The Hand of Man",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66749.jpg"
+  },
+  {
+    "source_id": "photo_23781",
+    "title": "Rue Royale et Restes des Barricades de 1848",
+    "artist": "Hippolyte Bayard\nFrench, 1801–1887",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23781.jpg"
+  },
+  {
+    "source_id": "photo_212168",
+    "title": "Animal Locomotion, Plate 535",
+    "artist": "Eadweard Muybridge\nEnglish, active United States, 1830–1904",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_212168.jpg"
+  },
+  {
+    "source_id": "photo_32064",
+    "title": "Sherman and His Generals",
+    "artist": "George N. Barnard\nAmerican, 1819–1902",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_32064.jpg"
+  },
+  {
+    "source_id": "photo_150104",
+    "title": "Julia Jackson",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_150104.jpg"
+  },
+  {
+    "source_id": "photo_23788",
+    "title": "Le Pont-Neuf, les quais, les bains \"A la Samaritaine\" et la Tour St Jacques",
+    "artist": "Hippolyte Bayard\nFrench, 1801–1887",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_23788.jpg"
+  },
+  {
+    "source_id": "photo_66294",
+    "title": "Venice",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66294.jpg"
+  },
+  {
+    "source_id": "photo_66873",
+    "title": "Sir John Herschel",
+    "artist": "Julia Margaret Cameron\nEnglish, 1815–1879",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66873.jpg"
+  },
+  {
+    "source_id": "photo_66462",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66462.jpg"
+  },
+  {
+    "source_id": "photo_66577",
+    "title": "From My Window at An American Place, Southwest",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66577.jpg"
+  },
+  {
+    "source_id": "photo_66721",
+    "title": "The Railroad Yard, Winter",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66721.jpg"
+  },
+  {
+    "source_id": "photo_11282",
+    "title": "Untitled",
+    "artist": "Artist unknown\nGerman, 19th century",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_11282.jpg"
+  },
+  {
+    "source_id": "photo_68994",
+    "title": "Tree, Forest of Fontainebleau",
+    "artist": "Gustave Le Gray\nFrench, 1820–1884",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_68994.jpg"
+  },
+  {
+    "source_id": "photo_66446",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66446.jpg"
+  },
+  {
+    "source_id": "photo_66347",
+    "title": "Rebecca Salsbury Strand",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_66347.jpg"
+  },
+  {
+    "source_id": "photo_143447",
+    "title": "Octave Feuillet (French novelist and playwright, 1821-1890)",
+    "artist": "Antoine Samuel Adam-Salomon\nFrench, 1811–1881",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_143447.jpg"
+  },
+  {
+    "source_id": "photo_38945",
+    "title": "Portrait of Talbot's Wife (Constance) or Half-Sister (Caroline or Horatia)",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_38945.jpg"
+  },
+  {
+    "source_id": "photo_111063",
+    "title": "Georgia O'Keeffe",
+    "artist": "Alfred Stieglitz\nAmerican, 1864–1946",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_111063.jpg"
+  },
+  {
+    "source_id": "photo_27083",
+    "title": "The Chess Players",
+    "artist": "William Henry Fox Talbot\nEnglish, 1800–1877",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_27083.jpg"
+  },
+  {
+    "source_id": "photo_212217",
+    "title": "Winged Victory of Samothrace (Victoire de Samothrace)",
+    "artist": "Artist unknown",
+    "category": "photo",
+    "image_path": "dataset/photo/photo_212217.jpg"
+  },
+  {
+    "source_id": "graphic_design_89503",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎\nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_89503.jpg"
+  },
+  {
+    "source_id": "graphic_design_105073",
+    "title": "The Creation of Adam",
+    "artist": "Giovanni Benedetto Castiglione\nItalian, 1609-1664",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_105073.jpg"
+  },
+  {
+    "source_id": "graphic_design_88977",
+    "title": "Evening Snow on a Floss Shaper (Nurioke no bosetsu), from the series \"Eight Views of the Parlor (Zashiki hakkei)\"",
+    "artist": "Suzuki Harunobu 鈴木 春信 \nJapanese, 1725 (?)-1770",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_88977.jpg"
+  },
+  {
+    "source_id": "graphic_design_89856",
+    "title": "The actor Bando Mitsugoro II as Ishii Genzo",
+    "artist": "Toshusai Sharaku 東洲斎 写楽\nJapanese, active 1794-95",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_89856.jpg"
+  },
+  {
+    "source_id": "graphic_design_160144",
+    "title": "The Sick Child I",
+    "artist": "Edvard Munch (Norwegian, 1863-1944)\nprinted by Auguste Clot (French, 1858-1936)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_160144.jpg"
+  },
+  {
+    "source_id": "graphic_design_110881",
+    "title": "The Road to Calvary",
+    "artist": "Master of the Housebook\nGerman, active c. 1470-1500",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_110881.jpg"
+  },
+  {
+    "source_id": "graphic_design_111",
+    "title": "Martin Vanden Bogaert Desjardins",
+    "artist": "Gérard Edelinck (French, born Flanders, 1640-1707)\nafter Hyacinthe Rigaud (French, 1659-1743)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_111.jpg"
+  },
+  {
+    "source_id": "graphic_design_27",
+    "title": "Remembrance of Italy",
+    "artist": "Jean-Baptiste-Camille Corot (French, 1796-1875)\nprinted by Auguste Delâtre (French, 1822-1907)\npublished by Cadart et Chavalier, Editeurs (French, 1801-1900)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_27.jpg"
+  },
+  {
+    "source_id": "graphic_design_65",
+    "title": "Fishing Craft near the Cliffs at Collioure",
+    "artist": "Adolphe Appian\nFrench, 1818-1898",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_65.jpg"
+  },
+  {
+    "source_id": "graphic_design_16",
+    "title": "The Fall of the Giants",
+    "artist": "Salvator Rosa\nItalian, 1615-1673",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_16.jpg"
+  },
+  {
+    "source_id": "graphic_design_20",
+    "title": "It Rocks but is Not Sunk",
+    "artist": "Charles Meryon\nFrench, 1821-1868",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_20.jpg"
+  },
+  {
+    "source_id": "graphic_design_28",
+    "title": "Souvenir of Tuscany",
+    "artist": "Jean-Baptiste-Camille Corot\nFrench, 1796-1875",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_28.jpg"
+  },
+  {
+    "source_id": "graphic_design_24",
+    "title": "Portrait of Edouard Molé",
+    "artist": "Robert Nanteuil\nFrench, 1623-1678",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_24.jpg"
+  },
+  {
+    "source_id": "graphic_design_19",
+    "title": "View of Ponte Lugano on the Anio, from Views of Rome",
+    "artist": "Giovanni Battista Piranesi (Italian, 1720-1778)\npublished by Francesco (Italian, 1758-1810) and Pietro Piranesi (Italian, born 1758/9)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19.jpg"
+  },
+  {
+    "source_id": "graphic_design_100",
+    "title": "Simon Vouet",
+    "artist": "Robert van Voerst (Flemish, 1597-1636/37)\nafter Anthony van Dyck (Flemish, 1599-1641)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_100.jpg"
+  },
+  {
+    "source_id": "graphic_design_81",
+    "title": "Lame Beggar Asking for Alms, from T is al verwart-gaern (It's already confusing)",
+    "artist": "Pieter Jansz Quast\nDutch, 1606-1647",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_81.jpg"
+  },
+  {
+    "source_id": "graphic_design_145",
+    "title": "Louis Phélypeaux de la Vrillière",
+    "artist": "Robert Nanteuil\nFrench, 1623-1678",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_145.jpg"
+  },
+  {
+    "source_id": "graphic_design_22",
+    "title": "Villa Pamphili outside Porta S. Pancrazio, from Views of Rome",
+    "artist": "Giovanni Battista Piranesi (Italian, 1720-1778)\npublished by Francesco (Italian, 1758-1810) and Pietro Piranesi (Italian, born 1758/9)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_22.jpg"
+  },
+  {
+    "source_id": "graphic_design_86",
+    "title": "Two warriors, one seated asleep on a foreground rock, from Figurine series",
+    "artist": "Salvator Rosa\nItalian, 1615-1673",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_86.jpg"
+  },
+  {
+    "source_id": "graphic_design_87",
+    "title": "A warrior sits on a block and gestures; two figure are behind him, from Figurine series",
+    "artist": "Salvator Rosa\nItalian, 1615-1673",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_87.jpg"
+  },
+  {
+    "source_id": "graphic_design_25",
+    "title": "Jeronimo de Bran",
+    "artist": "Lucas Emil Vorsterman (Flemish, 1595-1675)\nafter Jan Lievens (Dutch, 1607-1674)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_25.jpg"
+  },
+  {
+    "source_id": "graphic_design_70",
+    "title": "The Double Bass Player",
+    "artist": "Alphonse Legros\nFrench, 1837-1911",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_70.jpg"
+  },
+  {
+    "source_id": "graphic_design_34",
+    "title": "Joseph Sold by his Brothers",
+    "artist": "Master of the Die (Italian, active c. 1530-1560)\nafter Raffaello Sanzio, called Raphael (Italian, 1483-1520)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_34.jpg"
+  },
+  {
+    "source_id": "graphic_design_89",
+    "title": "Rest on the Flight into Egypt",
+    "artist": "Bartolomeo Biscaino\nItalian, before 1629-1657",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_89.jpg"
+  },
+  {
+    "source_id": "graphic_design_66",
+    "title": "A Young Man Caressing the Young Hostess",
+    "artist": "Cornelis Pietersz Bega\nDutch, 1631/32-1664",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_66.jpg"
+  },
+  {
+    "source_id": "graphic_design_24645",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei)\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎 \nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_24645.jpg"
+  },
+  {
+    "source_id": "graphic_design_23",
+    "title": "The Arch of Septimus Severus",
+    "artist": "Luigi Rossini\nItalian, 1790-1857",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_23.jpg"
+  },
+  {
+    "source_id": "graphic_design_56",
+    "title": "Anne of Austria, Queen of France",
+    "artist": "Robert Nanteuil (French, 1623-1678)\nafter Pierre Mignard I (French, 1612-1695)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_56.jpg"
+  },
+  {
+    "source_id": "graphic_design_48",
+    "title": "Mower Honing a Scythe",
+    "artist": "Jules Bastien-Lepage\nFrench, 1848-1884",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_48.jpg"
+  },
+  {
+    "source_id": "graphic_design_110",
+    "title": "Hyacinthe Rigaud",
+    "artist": "Gérard Edelinck (French, born Flanders, 1640-1707)\nafter Hyacinthe Rigaud (French, 1659-1743)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_110.jpg"
+  },
+  {
+    "source_id": "graphic_design_9484",
+    "title": "“- Here, Eudoxie, take my bear skin... since from now on I will not have the pleasure any more to wear it, I give it to you to make a muff out of it... This way I have at least the satisfaction of seeing it from time to time”",
+    "artist": "Honoré Victorin Daumier\nFrench, 1808-1879",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_9484.jpg"
+  },
+  {
+    "source_id": "graphic_design_95",
+    "title": "Daniel Mytens",
+    "artist": "Paul Pontius (Flemish, 1603-1658)\nafter Anthony van Dyck (Flemish, 1599-1641)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_95.jpg"
+  },
+  {
+    "source_id": "graphic_design_99",
+    "title": "Jan Lievens",
+    "artist": "Lucas Emil Vorsterman (Flemish, 1595-1675)\nafter Anthony van Dyck (Flemish, 1599-1641)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_99.jpg"
+  },
+  {
+    "source_id": "graphic_design_44",
+    "title": "The Prophet Amos",
+    "artist": "Attributed to Baccio Baldini\nItalian, c. 1436-1487",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_44.jpg"
+  },
+  {
+    "source_id": "graphic_design_7624",
+    "title": "Komurasaki of the Miuraya and Shirai Gompachi (Miuraya Komurasaki, Shirai Gompachi)",
+    "artist": "Kitagawa Utamaro 喜多川 歌麿\nJapanese, c.1753-1806",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7624.jpg"
+  },
+  {
+    "source_id": "graphic_design_4714",
+    "title": "Ideal Pastoral Life",
+    "artist": "Edward Calvert\nEnglish, 1799-1883",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4714.jpg"
+  },
+  {
+    "source_id": "graphic_design_58",
+    "title": "Portrait of a Sixty-year-old Woman, from Recueil d'estampes d'après les plus célèbres tableaux de la Galerie Royale de Dresde",
+    "artist": "Pieter Tanjé (Dutch, 1706-1761)\nafter Peter Paul Rubens (Flemish, 1577-1640)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_58.jpg"
+  },
+  {
+    "source_id": "graphic_design_60",
+    "title": "Pierre Dupuis, Painter to the King",
+    "artist": "Antoine Masson (French, 1636-1700)\nafter Nicolas Mignard (French, 1606-1668)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_60.jpg"
+  },
+  {
+    "source_id": "graphic_design_62",
+    "title": "Head of Executioner, from John Evelyn's Sculptura",
+    "artist": "Richard Houston (Irish, circa 1721–1775)\nafter Prince Rupert of the Rhine (German, 1619-1682)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_62.jpg"
+  },
+  {
+    "source_id": "graphic_design_46",
+    "title": "Portrait Bust of a Woman with a Large Collar, from Perfect School to Learn How to Draw the Entire Human Body (English translation)",
+    "artist": "Luca Ciamberlano (Italian, c. 1580-c. 1641)\nafter Agostino Carracci (Italian, 1557-1602)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_46.jpg"
+  },
+  {
+    "source_id": "graphic_design_50",
+    "title": "Susanna Surprised by the Elders, from The Story of Susanna",
+    "artist": "Heinrich Aldegrever\nGerman, 1502-c.1560",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_50.jpg"
+  },
+  {
+    "source_id": "graphic_design_67",
+    "title": "The Shower",
+    "artist": "Charles François Daubigny\nFrench, 1817-1878",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_67.jpg"
+  },
+  {
+    "source_id": "graphic_design_71",
+    "title": "Old Oaks at Bas Bréau",
+    "artist": "Adolphe Martial Potémont\nFrench, 1828-1883",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_71.jpg"
+  },
+  {
+    "source_id": "graphic_design_4371",
+    "title": "Hamamatsu, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4371.jpg"
+  },
+  {
+    "source_id": "graphic_design_11106",
+    "title": "Bowl of Fruit",
+    "artist": "Marsden Hartley\nAmerican, 1877-1943",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11106.jpg"
+  },
+  {
+    "source_id": "graphic_design_72",
+    "title": "The Bull",
+    "artist": "Paulus Potter\nDutch, 1625-1654",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_72.jpg"
+  },
+  {
+    "source_id": "graphic_design_30",
+    "title": "The Battle around the Shield and Lance",
+    "artist": "Giovanni Jacopo Caraglio (Italian, 1500/05–1565)\nafter Raffaello Sanzio, called Raphael (Italian, 1483-1520)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_30.jpg"
+  },
+  {
+    "source_id": "graphic_design_40",
+    "title": "Andromeda",
+    "artist": "Jan Saenredam (Dutch, 1565-1607)\nafter Hendrick Goltzius (Dutch, 1558-1617)\npublished by Frederick de Wit (Dutch, c. 1629-1706)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_40.jpg"
+  },
+  {
+    "source_id": "graphic_design_49",
+    "title": "L'Auberge du soleil levant",
+    "artist": "Charles Joseph Beauverie\nFrench, 1839-1923",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_49.jpg"
+  },
+  {
+    "source_id": "graphic_design_68",
+    "title": "Saint John the Evangelist",
+    "artist": "Paolo Farinati\nItalian, 1524-c. 1606",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_68.jpg"
+  },
+  {
+    "source_id": "graphic_design_116",
+    "title": "Gaspar Charrier, King's Secretary",
+    "artist": "Antoine Masson (French, 1636-1700)\nafter Thomas Blanchet (French, c. 1614-1689)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_116.jpg"
+  },
+  {
+    "source_id": "graphic_design_91",
+    "title": "Saint William of Maleval",
+    "artist": "After Salvator Rosa\nItalian, 1615-1673\nCarlo Antonini ?\nc.1740 - c.1784",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_91.jpg"
+  },
+  {
+    "source_id": "graphic_design_36",
+    "title": "Saint Jerome",
+    "artist": "Antoine Masson\nFrench, 1636-1700",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_36.jpg"
+  },
+  {
+    "source_id": "graphic_design_32",
+    "title": "St. Jerome Praying",
+    "artist": "Claude Mellan\nFrench, 1598-1688",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_32.jpg"
+  },
+  {
+    "source_id": "graphic_design_9381",
+    "title": "Head of an Old Woman (so-called portrait of Visscher's mother)",
+    "artist": "Cornelis Visscher\nDutch, c. 1629-1658",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_9381.jpg"
+  },
+  {
+    "source_id": "graphic_design_77",
+    "title": "Jan de Wael",
+    "artist": "Anthony van Dyck\nFlemish, 1599-1641",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_77.jpg"
+  },
+  {
+    "source_id": "graphic_design_8390",
+    "title": "Altarpiece with the Beautiful Virgin of Regensburg and Saints Christopher, Mary Magdalen, Florian and Catherine Standing in Niches, with God the Father Above",
+    "artist": "Albrecht Altdorfer\nGerman, c.1480-1538",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_8390.jpg"
+  },
+  {
+    "source_id": "graphic_design_74",
+    "title": "Three Oriental Figures (Jacob and Laban?)",
+    "artist": "Rembrandt van Rijn\nDutch, 1606-1669",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_74.jpg"
+  },
+  {
+    "source_id": "graphic_design_4373",
+    "title": "Allegory of Envy",
+    "artist": "Cristofano Robetta\nItalian, 1462-c. 1535",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4373.jpg"
+  },
+  {
+    "source_id": "graphic_design_38",
+    "title": "Portrait of Jacques Nicolas Colbert, Archbishop of Rouen",
+    "artist": "Pierre Drevet (French, 1663-1738)\nafter Hyacinthe Rigaud (French, 1659-1743)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_38.jpg"
+  },
+  {
+    "source_id": "graphic_design_4368",
+    "title": "Mitsuke: Ferries Crossing the Tenryu River (Mitsuke, Tenryugawa funawatashi), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4368.jpg"
+  },
+  {
+    "source_id": "graphic_design_4376",
+    "title": "The Nativity and the Adoration of the Shepherds",
+    "artist": "Nicoletto da Modena\nItalian, active c. 1500–c. 1520",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4376.jpg"
+  },
+  {
+    "source_id": "graphic_design_22935",
+    "title": "Beauty Under an Umbrella in the Snow",
+    "artist": "Suzuki Harunobu 鈴木 春信 \nJapanese, 1725 (?)-1770",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_22935.jpg"
+  },
+  {
+    "source_id": "graphic_design_33",
+    "title": "The Marriage of the Virgin",
+    "artist": "Schelte Adamsz. Bolswert (Dutch, active in Flanders, c. 1586–1659)\nafter Peter Paul Rubens (Flemish, 1577-1640)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_33.jpg"
+  },
+  {
+    "source_id": "graphic_design_143",
+    "title": "Crispin",
+    "artist": "Gérard Edelinck (French, born Flanders, 1640-1707)\nafter Theodorus Netscher (Dutch, born France, 1661-1732)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_143.jpg"
+  },
+  {
+    "source_id": "graphic_design_42",
+    "title": "Saint James the Greater",
+    "artist": "Master F.P. (Italian, c. 1530-1550)\nor after Girolamo Francesco Maria Mazzola, called Il Parmigianino (Italian, 1503-1540)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_42.jpg"
+  },
+  {
+    "source_id": "graphic_design_108",
+    "title": "Pierre de Montarsis",
+    "artist": "Gérard Edelinck (French, born Flanders, 1640-1707)\nafter Antoine Coypel (French, 1661-1722)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_108.jpg"
+  },
+  {
+    "source_id": "graphic_design_10933",
+    "title": "Les-Parents-Terribles series: Here is the little Dancer",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10933.jpg"
+  },
+  {
+    "source_id": "graphic_design_15243",
+    "title": "The Tragic Actor (Rouvière in the role of Hamlet)",
+    "artist": "Édouard Manet\nFrench, 1832-1883",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_15243.jpg"
+  },
+  {
+    "source_id": "graphic_design_86204",
+    "title": "Old Man and Young Girl",
+    "artist": "Henri de Toulouse-Lautrec\nFrench, 1864-1901",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_86204.jpg"
+  },
+  {
+    "source_id": "graphic_design_4370",
+    "title": "Allegory of Carnal Love",
+    "artist": "Cristofano Robetta\nItalian, 1462-c.1535",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4370.jpg"
+  },
+  {
+    "source_id": "graphic_design_21720",
+    "title": "Cranes on snow-covered pine",
+    "artist": "Katsushika Hokusai 葛飾 北斎\nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_21720.jpg"
+  },
+  {
+    "source_id": "graphic_design_10926",
+    "title": "Mishima: Morning Mist (Mishima, asagiri), from the series \"Fifty-three Stations of the Tokaido Road (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10926.jpg"
+  },
+  {
+    "source_id": "graphic_design_14446",
+    "title": "Sheet of Sketches",
+    "artist": "Eugène Delacroix\nFrench, 1798-1863",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_14446.jpg"
+  },
+  {
+    "source_id": "graphic_design_85",
+    "title": "A Warrior in Full Armor in a Grotto",
+    "artist": "Salvator Rosa\nItalian, 1615-1673",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_85.jpg"
+  },
+  {
+    "source_id": "graphic_design_12764",
+    "title": "The Actor Otani Hiroji III as Kawazu no Saburo in the Play Myoto-giku Izu no Kisewata, Performed at the Ichimura Theater in the Eleventh Month, 1770",
+    "artist": "Katsukawa Shunsho 勝川 春章\nJapanese, 1726-1792",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_12764.jpg"
+  },
+  {
+    "source_id": "graphic_design_19366",
+    "title": "The Actors Tamazawa Saijiro I as the pageboy Umezaburo and Segawa Kikunojo I as Oroku in the play \"Sazareishi Suehiro Genji,\" performed at the Nakamura Theater in the first month, 1744",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19366.jpg"
+  },
+  {
+    "source_id": "graphic_design_13405",
+    "title": "Goldfish, from the series \"Elegant Comparison of Little Treasures (Furyu kodakara awase)\"",
+    "artist": "Kitagawa Utamaro 喜多川 歌麿\nJapanese, c.1753-1806",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13405.jpg"
+  },
+  {
+    "source_id": "graphic_design_4378",
+    "title": "Arai, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4378.jpg"
+  },
+  {
+    "source_id": "graphic_design_640",
+    "title": "The Triumph of Bacchus",
+    "artist": "Giulio Bonasone \nItalian, c. 1510–after 1576",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_640.jpg"
+  },
+  {
+    "source_id": "graphic_design_11024",
+    "title": "Les Propos de Thomas Vireloque: Misere et corde - first speech, then...",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11024.jpg"
+  },
+  {
+    "source_id": "graphic_design_4374",
+    "title": "Maisaka: The Ferry at Imagiri (Maisaka, Imagiri funawatashi), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Tokaido with Poem (Kyoka iri Tokaido)",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4374.jpg"
+  },
+  {
+    "source_id": "graphic_design_11050",
+    "title": "No. 37: Miyanokoshi, from the series \"Sixty-nine Stations of the Kisokaido (Kisokaido rokujukyu tsugi no uchi)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11050.jpg"
+  },
+  {
+    "source_id": "graphic_design_9565",
+    "title": "A Stagecoach",
+    "artist": "Horace Vernet (French, 1789-1863)\nprinted by Francois Seraphin Delpech (French, 1778-1825)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_9565.jpg"
+  },
+  {
+    "source_id": "graphic_design_20729",
+    "title": "Laocoön",
+    "artist": "Nicolò Boldrini (Italian, c. 1500–1566)\nafter Titian (Italian, c. 1488-1576)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_20729.jpg"
+  },
+  {
+    "source_id": "graphic_design_13506",
+    "title": "Woman Bathing",
+    "artist": "Mary Cassatt (American, 1844-1926)\nprinted with Leroy (French, active 1876-1900)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13506.jpg"
+  },
+  {
+    "source_id": "graphic_design_7625",
+    "title": "Anne-Sophie Herbert, Comtess de Carnarvon",
+    "artist": "Jean Morin\nFrench, c. 1590-1650",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7625.jpg"
+  },
+  {
+    "source_id": "graphic_design_9378",
+    "title": "Self-Portrait",
+    "artist": "Cornelis Visscher \nDutch, c. 1629-1658",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_9378.jpg"
+  },
+  {
+    "source_id": "graphic_design_10983",
+    "title": "Les Propos de Thomas Vireloque: His Majesty the King of beasts",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10983.jpg"
+  },
+  {
+    "source_id": "graphic_design_14482",
+    "title": "Design cover for West Point Song of the Graduates",
+    "artist": "James McNeill Whistler\nAmerican, 1834-1903",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_14482.jpg"
+  },
+  {
+    "source_id": "graphic_design_22938",
+    "title": "Drawing Lots for Prizes (Ho biki)",
+    "artist": "Kitagawa Utamaro 喜多川 歌麿\nJapanese, c.1753-1806",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_22938.jpg"
+  },
+  {
+    "source_id": "graphic_design_3070",
+    "title": "Elector Frederick III of Saxony, from Speculum intellectuale felicitatis humane",
+    "artist": "Wolf Traut (German, c.1486-1520)\nafter Lucas Cranach the Elder (German, 1472-1553)\npublished by Hieronymus Höltzel (German, active c. 1502-1525)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_3070.jpg"
+  },
+  {
+    "source_id": "graphic_design_11096",
+    "title": "Sketches of Four Heads and a Child",
+    "artist": "Umberto Boccioni\nItalian, 1882-1916",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11096.jpg"
+  },
+  {
+    "source_id": "graphic_design_11861",
+    "title": "Rue du Chasseur, Rouen",
+    "artist": "Donald Shaw MacLaughlan\nAmerican, born Canada, 1876-1938",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11861.jpg"
+  },
+  {
+    "source_id": "graphic_design_11873",
+    "title": "The Builders",
+    "artist": "Donald Shaw MacLaughlan\nAmerican, born Canada, 1876-1938",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11873.jpg"
+  },
+  {
+    "source_id": "graphic_design_11054",
+    "title": "No. 32: Seba, from the series \"Sixty-nine Stations of the Kisokaido (Kisokaido rokujukyu tsugi no uchi)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11054.jpg"
+  },
+  {
+    "source_id": "graphic_design_11137",
+    "title": "Berthe Morisot in Silhouette",
+    "artist": "Édouard Manet\nFrench, 1832-1883",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11137.jpg"
+  },
+  {
+    "source_id": "graphic_design_9452",
+    "title": "Peter Isbrandi",
+    "artist": "Cornelis Visscher \nDutch, c. 1629-1658",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_9452.jpg"
+  },
+  {
+    "source_id": "graphic_design_20992",
+    "title": "Ise, from an untitled series of Thirty-six Immortal Poets",
+    "artist": "Suzuki Harunobu 鈴木 春信 \nJapanese, 1725 (?)-1770",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_20992.jpg"
+  },
+  {
+    "source_id": "graphic_design_51498",
+    "title": "Adam and Eve",
+    "artist": "Albrecht Dürer\nGerman, 1471-1528",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_51498.jpg"
+  },
+  {
+    "source_id": "graphic_design_2363",
+    "title": "A Physionotrace Portraitist",
+    "artist": "Christoph-Wilhelm Bock (German, born 1754/55)\nafter Ambrosius Gabler (German, 1762-1834)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2363.jpg"
+  },
+  {
+    "source_id": "graphic_design_10876",
+    "title": "Louis XIV",
+    "artist": "Robert Nanteuil\nFrench, 1623-1678",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10876.jpg"
+  },
+  {
+    "source_id": "graphic_design_776",
+    "title": "Portrait of a Woman",
+    "artist": "Karl Koepping (German, 1848-1914)\nafter Rembrandt van Rijn (Dutch, 1606-1669)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_776.jpg"
+  },
+  {
+    "source_id": "graphic_design_115",
+    "title": "Guillaume de Brisacier",
+    "artist": "Antoine Masson (French, 1636-1700)\nafter Nicolas Mignard (French, 1606-1668)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_115.jpg"
+  },
+  {
+    "source_id": "graphic_design_19268",
+    "title": "May",
+    "artist": "Francesco Bartolozzi (Italian, 1727-1815)\nafter William Hamilton (English, 1751-1801)\npublished by John and Josiah Boydell (English, 18th century)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19268.jpg"
+  },
+  {
+    "source_id": "graphic_design_12016",
+    "title": "Drypoint Number Five: Portrait",
+    "artist": "Donald Shaw MacLaughlan\nAmerican, born Canada, 1876-1938",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_12016.jpg"
+  },
+  {
+    "source_id": "graphic_design_79008",
+    "title": "Eight Boys",
+    "artist": "Sebald Beham\nGerman, 1500-1550",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_79008.jpg"
+  },
+  {
+    "source_id": "graphic_design_3776",
+    "title": "Saint Christopher",
+    "artist": "Israhel van Meckenem the Younger\nGerman, c. 1440/45-1503",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_3776.jpg"
+  },
+  {
+    "source_id": "graphic_design_10993",
+    "title": "Les Propos de Thomas Vireloque: The old story, my lambkins",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10993.jpg"
+  },
+  {
+    "source_id": "graphic_design_17229",
+    "title": "The Scream",
+    "artist": "Edvard Munch\nNorwegian, 1863-1944",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_17229.jpg"
+  },
+  {
+    "source_id": "graphic_design_8056",
+    "title": "The Stream in the Gorge",
+    "artist": "Rodolphe Bresdin\nFrench, 1825-1885",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_8056.jpg"
+  },
+  {
+    "source_id": "graphic_design_18161",
+    "title": "At the Concert",
+    "artist": "Henri de Toulouse-Lautrec\nFrench, 1864-1901",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18161.jpg"
+  },
+  {
+    "source_id": "graphic_design_8678",
+    "title": "Landscape with Trees, Pond and Sheep",
+    "artist": "Willem Buytewech\nDutch, 1591/92-1624",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_8678.jpg"
+  },
+  {
+    "source_id": "graphic_design_7733",
+    "title": "Peasants Going to Work",
+    "artist": "Jean François Millet (French, 1814-1875)\nprinted by Auguste Delâtre (French, 1822-1907)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7733.jpg"
+  },
+  {
+    "source_id": "graphic_design_3446",
+    "title": "The Birth of Annette",
+    "artist": "Edouard Jean Vuillard\nFrench, 1868-1940",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_3446.jpg"
+  },
+  {
+    "source_id": "graphic_design_19386",
+    "title": "Susano-o no Mikoto Killing the Eight-headed Dragon",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19386.jpg"
+  },
+  {
+    "source_id": "graphic_design_87008",
+    "title": "Shower Below the Summit (Sanka hakuu), from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎 \nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_87008.jpg"
+  },
+  {
+    "source_id": "graphic_design_7604",
+    "title": "The Little Errand Girl",
+    "artist": "Henri de Toulouse-Lautrec\nFrench, 1864-1901",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7604.jpg"
+  },
+  {
+    "source_id": "graphic_design_21276",
+    "title": "André de Nerciat",
+    "artist": "Felix Bracquemond\nFrench, 1833–1914",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_21276.jpg"
+  },
+  {
+    "source_id": "graphic_design_6174",
+    "title": "Taking a Bow, plate eight from Yvette Guilbert",
+    "artist": "Henri de Toulouse-Lautrec (French, 1864-1901)\nprinted by Westminster Press (English, 20th century)\npublished by the Ernest Brown & Phillips (English, 20th century)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_6174.jpg"
+  },
+  {
+    "source_id": "graphic_design_70019",
+    "title": "Adam and Eve",
+    "artist": "Rembrandt van Rijn\nDutch, 1606-1669",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_70019.jpg"
+  },
+  {
+    "source_id": "graphic_design_10793",
+    "title": "Coat of Arms of Haarlem, end page to Counts and Countesses of Holland, Zeeland and West-Frisia",
+    "artist": "Cornelis Visscher \nDutch, c. 1629-1658",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10793.jpg"
+  },
+  {
+    "source_id": "graphic_design_11098",
+    "title": "Brother Martin Clasping the Iron Hand of Goetz",
+    "artist": "Eugène Delacroix\nFrench, 1798-1863",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11098.jpg"
+  },
+  {
+    "source_id": "graphic_design_2205",
+    "title": "N. W. Corner of LaSalle and Randolph, Chicago, Showing Court House Square in the Year 1864",
+    "artist": "Raoul Varin (French, 1865-1943)\npublished by Arthur Ackermann & Son (English, active in America, 1930-1991)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2205.jpg"
+  },
+  {
+    "source_id": "graphic_design_77333",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series \"Thirty-Six Views of Mount Fuji (Fugaku sanjurokkei)\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎\nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_77333.jpg"
+  },
+  {
+    "source_id": "graphic_design_2080",
+    "title": "The First Ten Minutes, plate two from The Leicestershire Hunt",
+    "artist": "John Dean Paul (English, 1775-1852)\npublished by Thomas McLean (English, 1788-1875)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2080.jpg"
+  },
+  {
+    "source_id": "graphic_design_181616",
+    "title": "Self-Portrait Etching at a Window",
+    "artist": "Rembrandt van Rijn\nDutch, 1606-1669",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_181616.jpg"
+  },
+  {
+    "source_id": "graphic_design_14688",
+    "title": "The Last Drop",
+    "artist": "Charles Joseph Hullmandel (English 1789-1850)\nafter Thomas Rowlandson (English, 1756-1827)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_14688.jpg"
+  },
+  {
+    "source_id": "graphic_design_18170",
+    "title": "Saint Simon",
+    "artist": "Master F.V.B.\nNetherlandish, active 1475-1500",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18170.jpg"
+  },
+  {
+    "source_id": "graphic_design_19318",
+    "title": "The Actor Segawa Kikunojo I as Hanjo in the play \"Tsumagoi Sumidagawa,\" performed at the Nakamura Theater in the third month, 1733",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19318.jpg"
+  },
+  {
+    "source_id": "graphic_design_13551",
+    "title": "Self-Portrait",
+    "artist": "Edgar Degas\nFrench, 1834-1917",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13551.jpg"
+  },
+  {
+    "source_id": "graphic_design_19040",
+    "title": "Snow at Benzaiten Shrine in Inokashira Pond (Inokashira no ike Benzaiten no yashiro yuki no kei), from the series \"Snow, Moon, and Flowers at Famous Places (Meisho setsugekka)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19040.jpg"
+  },
+  {
+    "source_id": "graphic_design_13636",
+    "title": "Woman Reclining in a Landscape",
+    "artist": "Giulio Campagnola\nItalian, c. 1482-1515/18",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13636.jpg"
+  },
+  {
+    "source_id": "graphic_design_25613",
+    "title": "Kanbara: Evening Snow (Kanbara, yoru no yuki), from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi),\" also known as the Hoeido Tokaido",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_25613.jpg"
+  },
+  {
+    "source_id": "graphic_design_13612",
+    "title": "The Penitence of Saint John Chrysostom",
+    "artist": "Lucas Cranach the Elder\nGerman, 1472-1553",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13612.jpg"
+  },
+  {
+    "source_id": "graphic_design_4314",
+    "title": "The Entombment",
+    "artist": "Workshop of Andrea Mantegna\nItalian, 1431-1506",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4314.jpg"
+  },
+  {
+    "source_id": "graphic_design_7681",
+    "title": "The Cowherd",
+    "artist": "Claude Lorrain\nFrench, 1600-1682",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7681.jpg"
+  },
+  {
+    "source_id": "graphic_design_4406",
+    "title": "The Beast with Seven Heads",
+    "artist": "Jean Duvet\nFrench, 1485-after 1561",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4406.jpg"
+  },
+  {
+    "source_id": "graphic_design_11876",
+    "title": "Pavia",
+    "artist": "Donald Shaw MacLaughlan\nAmerican, born Canada, 1876-1938",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11876.jpg"
+  },
+  {
+    "source_id": "graphic_design_18605",
+    "title": "Head of a Young Black Boy in Profile to Right",
+    "artist": "Wenceslaus Hollar\nBohemian, 1607-1677",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18605.jpg"
+  },
+  {
+    "source_id": "graphic_design_7364",
+    "title": "The Giant Wheel, plate 9 from Imaginary Prisons",
+    "artist": "Giovanni Battista Piranesi\nItalian, 1720-1778",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7364.jpg"
+  },
+  {
+    "source_id": "graphic_design_17257",
+    "title": "Two Women on the Shore",
+    "artist": "Edvard Munch\nNorwegian, 1863-1944",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_17257.jpg"
+  },
+  {
+    "source_id": "graphic_design_19236",
+    "title": "The Courtesan Arihara of the Tsuruya, and Child Attendants Aoe and Sekiya (Tsuruya uchi Arihara, Aoe, Sekiya), from an untitled series of courtesans",
+    "artist": "Kitagawa Utamaro 喜多川 歌麿\nJapanese, c.1753-1806",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19236.jpg"
+  },
+  {
+    "source_id": "graphic_design_19326",
+    "title": "The Actors Sanogawa Ichimatsu I as Senjiro disguised as Kichisaburo and Nakamura Tomijuro I as Oshichi in the joruri \"Midaregami Yoru no Amigasa,\" performed at the Nakamura Theater in the first month, 1742",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19326.jpg"
+  },
+  {
+    "source_id": "graphic_design_2914",
+    "title": "Hara, from the series \"\"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎\nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2914.jpg"
+  },
+  {
+    "source_id": "graphic_design_7605",
+    "title": "Shoki the Demon Queller",
+    "artist": "Katsukawa Shun'ei\nJapanese, 1762-1819",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7605.jpg"
+  },
+  {
+    "source_id": "graphic_design_2906",
+    "title": "Odawara, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎\nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2906.jpg"
+  },
+  {
+    "source_id": "graphic_design_2144",
+    "title": "Old Sarum",
+    "artist": "David Lucas (English, 1802-1881)\nafter John Constable (English, 1776-1837)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2144.jpg"
+  },
+  {
+    "source_id": "graphic_design_2082",
+    "title": "A Struggle for the Start, plate one from The Leicestershire Hunt",
+    "artist": "John Dean Paul (English, 1775-1852)\nThomas McLean (English, 1788-1875)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2082.jpg"
+  },
+  {
+    "source_id": "graphic_design_2306",
+    "title": "The Circle of the Thieves; Agnolo Brunelleschi Attacked by a Six-Footed Serpent. Inferno, canto XXV",
+    "artist": "William Blake\nEnglish, 1757-1827",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2306.jpg"
+  },
+  {
+    "source_id": "graphic_design_2484",
+    "title": "The Emperor Maximilian Presented to Christ by His Patron Saints",
+    "artist": "Hans Springinklee\nGerman, c. 1495-after 1522",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2484.jpg"
+  },
+  {
+    "source_id": "graphic_design_11140",
+    "title": "Normandy",
+    "artist": "Eugène Isabey (French, 1803-1886)\nprinted by Francois Seraphin Delpech (French, 1778-1825)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11140.jpg"
+  },
+  {
+    "source_id": "graphic_design_19055",
+    "title": "Korean Embassy Parade",
+    "artist": "Attributed to Hishikawa Moronobu\nJapanese, (?)-1694",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19055.jpg"
+  },
+  {
+    "source_id": "graphic_design_20994",
+    "title": "Double-Flowered Cherry: Motoura of the Minami Yamasakiya (Minami Yamasakiya uchi Motoura, Yaezakura), from the series \"Beauties of the Floating World Compared to Flowers (Ukiyo bijin hana ni yosu)\"",
+    "artist": "Suzuki Harunobu 鈴木 春信 \nJapanese, 1725 (?)-1770",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_20994.jpg"
+  },
+  {
+    "source_id": "graphic_design_7629",
+    "title": "Le Tocsin",
+    "artist": "Henri de Toulouse-Lautrec\nFrench, 1864-1901",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7629.jpg"
+  },
+  {
+    "source_id": "graphic_design_10947",
+    "title": "Les-Parents-Terribles series: Will you read that chapter over again...",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10947.jpg"
+  },
+  {
+    "source_id": "graphic_design_3728",
+    "title": "The Betrayal, from The Passion",
+    "artist": "Israhel van Meckenem the Younger\nGerman, c. 1440/45-1503",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_3728.jpg"
+  },
+  {
+    "source_id": "graphic_design_55330",
+    "title": "The Four Horsemen of the Apocalypse, from The Apocalypse",
+    "artist": "Albrecht Dürer\nGerman, 1471-1528",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_55330.jpg"
+  },
+  {
+    "source_id": "graphic_design_5150",
+    "title": "Summer: Planting Rice (Natsu: taue no zu), No. 2 from the series \"The Four Seasons of Farmers (Shiki no hyakusho)\"",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_5150.jpg"
+  },
+  {
+    "source_id": "graphic_design_80077",
+    "title": "Christ Crucified between the Two Thieves: \"The Three Crosses\"",
+    "artist": "Rembrandt van Rijn\nDutch, 1606-1669",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_80077.jpg"
+  },
+  {
+    "source_id": "graphic_design_18307",
+    "title": "Shirasuka: Shiomi Slope,no. 33 from the series Fifty-Three Stations of the Tokaido (Tōkaidō gojūsan tsugi)",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18307.jpg"
+  },
+  {
+    "source_id": "graphic_design_18286",
+    "title": "Colinet Mocked by Two Boys, from The Pastorals of Virgil",
+    "artist": "William Blake\nEnglish, 1757-1827",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18286.jpg"
+  },
+  {
+    "source_id": "graphic_design_13617",
+    "title": "Nadar Elevating Photography to the Heights of Art, plate 367 from Souvenirs d’artistes",
+    "artist": "Honoré Victorin Daumier \nFrench, 1808-1879",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13617.jpg"
+  },
+  {
+    "source_id": "graphic_design_10937",
+    "title": "Les-Parents-Terribles series: It's Pretty, But...",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10937.jpg"
+  },
+  {
+    "source_id": "graphic_design_18366",
+    "title": "Oumayagashi, from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18366.jpg"
+  },
+  {
+    "source_id": "graphic_design_10932",
+    "title": "Snow at Akabane Bridge in Shiba (Shiba Akabane no yuki), from the series \"Famous Places in the Eastern Capital (Toto meisho)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10932.jpg"
+  },
+  {
+    "source_id": "graphic_design_19832",
+    "title": "The Maple Festival (Momiji no ga) from chapter 7 of The Tale of Genji",
+    "artist": "Kitao Shigemasa\nJapanese, 1739-1820",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19832.jpg"
+  },
+  {
+    "source_id": "graphic_design_2122",
+    "title": "River Stour, Suffolk",
+    "artist": "David Lucas (English, 1802-1881)\nafter John Constable (English, 1776-1837)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2122.jpg"
+  },
+  {
+    "source_id": "graphic_design_7390",
+    "title": "Old Man with a Boy Reading",
+    "artist": "Jean Jacques de Boissieu\nFrench, 1736-1810",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7390.jpg"
+  },
+  {
+    "source_id": "graphic_design_79895",
+    "title": "Rue Transnonain, on April 15, 1834, October 2, 1834, plate 24 from L’Association mensuelle",
+    "artist": "Honoré Victorin Daumier\nFrench, 1808-1879",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_79895.jpg"
+  },
+  {
+    "source_id": "graphic_design_8935",
+    "title": "The Actor Ichikawa Danjuro II as Soga no Goro and Nakamura Takesaburo I as Kewaizaka no Shosho in the play \"Bando Ichi Kotobuki Soga,\" performed at the Nakamura Theater in the first month, 1715",
+    "artist": "Attributed to Torii Kiyonobu I\nJapanese, 1664-1729",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_8935.jpg"
+  },
+  {
+    "source_id": "graphic_design_15108",
+    "title": "Feste Bacchique, plate 97 from \" L'Oeuvre d'Antoine Watteau\"",
+    "artist": "Jean Moyreau (French, 1690-1762)\nafter Jean Antoine Watteau (French, 1684-1721)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_15108.jpg"
+  },
+  {
+    "source_id": "graphic_design_10922",
+    "title": "Macaw on a pine branch",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10922.jpg"
+  },
+  {
+    "source_id": "graphic_design_2056",
+    "title": "Saint Albans Steeplechase",
+    "artist": "Charles Hunt (English, 1803-1877)\nafter James Pollard (English, 1797-1867)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2056.jpg"
+  },
+  {
+    "source_id": "graphic_design_13531",
+    "title": "Maternal Caress",
+    "artist": "Mary Cassatt (American, 1844-1926)\nprinted with Leroy (French, active 1876-1900)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13531.jpg"
+  },
+  {
+    "source_id": "graphic_design_14440",
+    "title": "La Rixe (The Brawl)",
+    "artist": "Charles-Melchior Descourtis (French, 1753-1820)\nCharles Auguste Taunay (French, 1769-1824)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_14440.jpg"
+  },
+  {
+    "source_id": "graphic_design_13192",
+    "title": "Asakusa Rice Fields and Torinomachi Festival (Asakusa tanbo Torinomachi mode), from the series \"One Hundred Famous Views of Edo (Meisho Edo hyakkei)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13192.jpg"
+  },
+  {
+    "source_id": "graphic_design_3035",
+    "title": "Sakanoshita, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi)\"",
+    "artist": "Katsushika Hokusai 葛飾 北斎\nJapanese, 1760-1849",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_3035.jpg"
+  },
+  {
+    "source_id": "graphic_design_2876",
+    "title": "Venus Sur Les Aux",
+    "artist": "Jean-François Janinet\nFrench, 1752-1814",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2876.jpg"
+  },
+  {
+    "source_id": "graphic_design_7537",
+    "title": "The Actors Segawa Kikunojo I as Ochiyo and Matsushima Kichisaburo as Ochiyo's spirit in the play \"Higashiyama Gojitsu Yaoya Hanbei,\" performed at the Nakamura Theater in the eighth month, 1744",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_7537.jpg"
+  },
+  {
+    "source_id": "graphic_design_18897",
+    "title": "The actors Ichikawa Omezo I (R) as Tomita Hyotaro and Otani Oniji III (L) as Kawashima Jibugoro",
+    "artist": "Toshusai Sharaku 東洲斎 写楽\nJapanese, active 1794-95\nPublisher: Tsutaya Juzaburo\nJapanese, 1748-1797",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18897.jpg"
+  },
+  {
+    "source_id": "graphic_design_19559",
+    "title": "The Lamentation, from The Large Passion",
+    "artist": "Albrecht Dürer\nGerman, 1471-1528",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19559.jpg"
+  },
+  {
+    "source_id": "graphic_design_19900",
+    "title": "Beauties of the Three Capitals: Shimabara in Kyoto (right), Yoshiwara in Edo (center), and Shinmachi in Osaka (left)",
+    "artist": "Torii Kiyohiro\nJapanese, active c. 1737-76\nand\nTorii Kiyomitsu I\nJapanese, 1735–1785",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19900.jpg"
+  },
+  {
+    "source_id": "graphic_design_19352",
+    "title": "The Actor Ichikawa Ebizo II casting a curse at the hour of the ox",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19352.jpg"
+  },
+  {
+    "source_id": "graphic_design_18278",
+    "title": "Hodogaya: Katabira River and Katabira Brige (Hodogaya, Katabiragawa Katabirabashi)—No. 5, from the series \"Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi),\" also known as the Reisho Tokaido",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18278.jpg"
+  },
+  {
+    "source_id": "graphic_design_11132",
+    "title": "Les Partageuses: Thursday you dined at Vachette's",
+    "artist": "Paul Gavarni\nFrench, 1804-1866",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11132.jpg"
+  },
+  {
+    "source_id": "graphic_design_13508",
+    "title": "The Letter",
+    "artist": "Mary Cassatt (American, 1844-1926)\nprinted with Leroy (French, active 1876-1900)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13508.jpg"
+  },
+  {
+    "source_id": "graphic_design_12081",
+    "title": "The Last Words of Jean Jacques Rousseau",
+    "artist": "Heinrich Guttenberg (German, 1749-1818)\nafter Jean Michel Moreau (French, 1741-1814)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_12081.jpg"
+  },
+  {
+    "source_id": "graphic_design_2109",
+    "title": "Portrait of Edmond de Goncourt",
+    "artist": "Felix Bracquemond\nFrench, 1833–1914",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2109.jpg"
+  },
+  {
+    "source_id": "graphic_design_3617",
+    "title": "The Actor Segawa Kikunojo I as Katakai in the play \"Mugen no Kane Omoi no Akatsuki,\" performed at the Nakamura Theater in the third month, 1746",
+    "artist": "Torii Kiyomasu II\nJapanese, 1706 (?)–1763 (?)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_3617.jpg"
+  },
+  {
+    "source_id": "graphic_design_18416",
+    "title": "No. 56: Mieji, from the series \"Sixty-nine Stations of the Kisokaido (Kisokaido rokujukyu tsugi no uchi)\"",
+    "artist": "Utagawa Hiroshige 歌川 広重\nJapanese, 1797-1858",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_18416.jpg"
+  },
+  {
+    "source_id": "graphic_design_11735",
+    "title": "Tour de Beurre, Rouen",
+    "artist": "Donald Shaw MacLaughlan\nAmerican, born Canada, 1876-1938",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11735.jpg"
+  },
+  {
+    "source_id": "graphic_design_2171",
+    "title": "Salisbury Cathedral from the Meadows: the Rainbow",
+    "artist": "David Lucas (English, 1802-1881)\nafter John Constable (English, 1776-1837)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2171.jpg"
+  },
+  {
+    "source_id": "graphic_design_10048",
+    "title": "The Martyrdom of Saint Sebastian",
+    "artist": "Hans Baldung Grien\nGerman, 1484/85-1545",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_10048.jpg"
+  },
+  {
+    "source_id": "graphic_design_11208",
+    "title": "Plate Four, from Souvenir of Brittany",
+    "artist": "Eugène Isabey (French, 1803-1886)\nprinted by Charles Étienne Pierre Motte (French, 1785-1836)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_11208.jpg"
+  },
+  {
+    "source_id": "graphic_design_2092",
+    "title": "Lady Elizabeth Montagu",
+    "artist": "James McArdell (Irish, c. 1728-1765)\nafter Sir Joshua Reynolds (English, 1723-1792)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_2092.jpg"
+  },
+  {
+    "source_id": "graphic_design_13404",
+    "title": "Title Page, from A select collection of views and ruins in Rome and its vicinity",
+    "artist": "James Merigot\nFrench, active in England, 1760-1824\npublished by James Merigot and Richard Edwards (English, active c. 1795)",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_13404.jpg"
+  },
+  {
+    "source_id": "graphic_design_4583",
+    "title": "Railway Encroachment",
+    "artist": "Francis Seymour Haden\nEnglish, 1818-1910",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_4583.jpg"
+  },
+  {
+    "source_id": "graphic_design_19021",
+    "title": "Dalliance",
+    "artist": "Attributed to Sugimura Jihei \nJapanese, active c. 1681-98",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_19021.jpg"
+  },
+  {
+    "source_id": "graphic_design_44743",
+    "title": "The Sleep of Reason Produces Monsters, plate 43 from Los Caprichos",
+    "artist": "Francisco José de Goya y Lucientes\nSpanish, 1746-1828",
+    "category": "graphic_design",
+    "image_path": "dataset/graphic_design/graphic_design_44743.jpg"
+  }
+]
