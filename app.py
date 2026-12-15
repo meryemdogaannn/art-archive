@@ -9,9 +9,11 @@ import streamlit as st
 from PIL import Image, ImageOps
 from sklearn.cluster import KMeans
 from sklearn.linear_model import LogisticRegression
+from sklearn.preprocessing import StandardScaler
 
 sys.path.append(str(Path(__file__).resolve().parent / "src"))
 from db import get_connection, resolve_path
+from features import image_features, to_vector
 
 st.set_page_config(page_title="Art Archive", page_icon="🎨", layout="wide")
 
@@ -86,35 +88,15 @@ def similar_of(pid):
 
 @st.cache_resource
 def load_index():
-    rows = run("""SELECT p.poster_id, p.title, p.image_path, p.primary_genre, e.embedding
-                  FROM posters p JOIN poster_embeddings e ON e.poster_id = p.poster_id
+    rows = run("""SELECT p.poster_id, p.title, p.image_path, p.primary_genre, f.feature_vector
+                  FROM posters p JOIN poster_features f ON f.poster_id = p.poster_id
                   ORDER BY p.poster_id""")
     meta = [r[:4] for r in rows]
-    X = np.array([r[4] for r in rows], dtype=np.float32)
-    clf = LogisticRegression(max_iter=2000).fit(X, [m[3] for m in meta])
-    return meta, X, clf
-
-
-@st.cache_resource
-def load_clip():
-    from transformers import CLIPModel, CLIPProcessor
-    name = "openai/clip-vit-base-patch32"
-    return CLIPProcessor.from_pretrained(name), CLIPModel.from_pretrained(name).eval()
-
-
-@st.cache_data(show_spinner="Analyzing your image...")
-def upload_embedding(data: bytes):
-    import torch
-    processor, model = load_clip()
-    img = Image.open(io.BytesIO(data)).convert("RGB")
-    inputs = processor(images=[img], return_tensors="pt")
-    with torch.no_grad():
-        out = model.get_image_features(**inputs)
-        if not isinstance(out, torch.Tensor):
-            out = out.pooler_output
-        out = torch.nn.functional.normalize(out, p=2, dim=-1)
-    return out[0].tolist()
-
+    X = np.array([to_vector(r[4]) for r in rows])
+    scaler = StandardScaler().fit(X)
+    Xs = scaler.transform(X)
+    clf = LogisticRegression(max_iter=2000).fit(Xs, [m[3] for m in meta])
+    return meta, Xs, scaler, clf
 
 
 # GÖRSEL / PALET YARDIMCILARI
@@ -141,16 +123,6 @@ def compute_palette(rgb, size):
         out.append(("#{:02X}{:02X}{:02X}".format(r, g, b), float(shares[idx])))
     return out
 
-
-def compute_features(rgb):
-    gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
-    r, g, b = [rgb[:, :, i].astype(float) for i in range(3)]
-    rg, yb = r - g, 0.5 * (r + g) - b
-    colorfulness = (np.sqrt(np.std(rg) ** 2 + np.std(yb) ** 2)
-                    + 0.3 * np.sqrt(np.mean(rg) ** 2 + np.mean(yb) ** 2))
-    return (float(np.mean(gray)), float(np.std(gray)),
-            float(np.mean(hsv[:, :, 1])), float(colorfulness))
 
 
 def hex_to_rgb(h):
@@ -332,14 +304,16 @@ else:
         size = st.slider("Number of colors", 4, 32, 8, key="size_up")
         show_palette(compute_palette(rgb, size), Path(file.name).stem, key="up")
 
+    feats = image_features(rgb)
+
     st.divider()
     st.markdown("## Visual Properties")
-    show_features(compute_features(rgb))
+    show_features([feats[k] for k in ("brightness", "contrast", "saturation", "colorfulness")])
 
-    meta, X, clf = load_index()
-    emb = np.array(upload_embedding(data), dtype=np.float32)
+    meta, Xs, scaler, clf = load_index()
+    vec = scaler.transform(to_vector(feats).reshape(1, -1))
 
-    proba = clf.predict_proba(emb.reshape(1, -1))[0]
+    proba = clf.predict_proba(vec)[0]
     best = int(np.argmax(proba))
     st.divider()
     st.markdown("## Predicted Category")
@@ -347,6 +321,6 @@ else:
     c[0].metric("Most likely", CATEGORIES.get(clf.classes_[best], clf.classes_[best]))
     c[1].metric("Confidence", f"{proba[best] * 100:.1f}%")
 
-    top5 = np.argsort(X @ emb)[::-1][:5]
+    top5 = np.argsort(np.linalg.norm(Xs - vec, axis=1))[:5]
     st.divider()
     show_cards([meta[i] for i in top5], "Similar Images in the Collection")

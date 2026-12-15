@@ -3,7 +3,9 @@ import numpy as np
 from psycopg2.extras import Json
 from sklearn.cluster import KMeans
 
+
 from db import get_connection, resolve_path
+from features import image_features
 
 PALETTE_SIZE = 8
 
@@ -25,21 +27,7 @@ for poster_id, image_path in rows:
 
         rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
 
-        gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
-        hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV)
-        brightness = float(np.mean(gray))
-        contrast = float(np.std(gray))
-        saturation = float(np.mean(hsv[:, :, 1]))
-
-        r = rgb[:, :, 0].astype(float)
-        g = rgb[:, :, 1].astype(float)
-        b = rgb[:, :, 2].astype(float)
-        rg = r - g
-        yb = 0.5 * (r + g) - b
-        colorfulness = float(
-            np.sqrt(np.std(rg) ** 2 + np.std(yb) ** 2)
-            + 0.3 * np.sqrt(np.mean(rg) ** 2 + np.mean(yb) ** 2)
-        )
+        features = image_features(rgb)
 
         cur.execute("""
             INSERT INTO poster_features
@@ -51,9 +39,8 @@ for poster_id, image_path in rows:
                 saturation = EXCLUDED.saturation,
                 colorfulness = EXCLUDED.colorfulness,
                 feature_vector = EXCLUDED.feature_vector
-        """, (poster_id, brightness, contrast, saturation, colorfulness,
-              Json({"brightness": brightness, "contrast": contrast,
-                    "saturation": saturation, "colorfulness": colorfulness})))
+        """, (poster_id, features["brightness"], features["contrast"],
+              features["saturation"], features["colorfulness"], Json(features)))
 
 
         small = cv2.resize(rgb, (150, 150)).reshape(-1, 3)

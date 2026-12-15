@@ -5,6 +5,4 @@ psycopg2-binary
 opencv-python-headless
 Pillow
 streamlit
-torch
-transformers
 requests

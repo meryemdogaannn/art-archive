@@ -1,19 +1,22 @@
 import numpy as np
 from sklearn.neighbors import NearestNeighbors
+from sklearn.preprocessing import StandardScaler
 
 from db import get_connection
+from features import to_vector
 
 K = 5
 
 conn = get_connection()
 cur = conn.cursor()
 
-cur.execute("SELECT poster_id, embedding FROM poster_embeddings ORDER BY poster_id")
+cur.execute("SELECT poster_id, feature_vector FROM poster_features ORDER BY poster_id")
 rows = cur.fetchall()
 ids = [r[0] for r in rows]
-X = np.array([r[1] for r in rows], dtype=np.float32)
+X = np.array([to_vector(r[1]) for r in rows])
+X = StandardScaler().fit_transform(X)
 
-knn = NearestNeighbors(n_neighbors=K + 1, metric="cosine").fit(X)
+knn = NearestNeighbors(n_neighbors=K + 1, metric="euclidean").fit(X)
 distances, indices = knn.kneighbors(X)
 
 records = []
@@ -35,7 +38,12 @@ cur.executemany("""
 """, records)
 conn.commit()
 
+cur.execute("SELECT poster_id, primary_genre FROM posters")
+genre = dict(cur.fetchall())
+same = sum(genre[q] == genre[s] for q, s, _, _ in records)
+
 print("Karşılaştırılan görsel:", len(ids))
 print("Yazılan benzerlik kaydı:", len(records))
+print(f"Aynı kategoriden öneri oranı: {same / len(records):.3f}")
 cur.close()
 conn.close()

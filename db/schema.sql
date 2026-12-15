@@ -12,14 +12,6 @@ CREATE TABLE IF NOT EXISTS posters (
 );
 
 
-CREATE TABLE IF NOT EXISTS poster_features (
-    poster_id      INT PRIMARY KEY REFERENCES posters(poster_id) ON DELETE CASCADE,
-    brightness     DOUBLE PRECISION,
-    contrast       DOUBLE PRECISION,
-    saturation     DOUBLE PRECISION,
-    colorfulness   DOUBLE PRECISION,
-    feature_vector JSONB
-);
 
 CREATE TABLE IF NOT EXISTS palette_colors (
     id         SERIAL PRIMARY KEY,
@@ -29,12 +21,6 @@ CREATE TABLE IF NOT EXISTS palette_colors (
     color_rank SMALLINT
 );
 
-CREATE TABLE IF NOT EXISTS poster_embeddings (
-    poster_id  INT PRIMARY KEY REFERENCES posters(poster_id) ON DELETE CASCADE,
-    model_name TEXT NOT NULL,
-    embedding  JSONB NOT NULL,
-    created_at TIMESTAMP DEFAULT now()
-);
 
 CREATE TABLE IF NOT EXISTS similarity_results (
     id                SERIAL PRIMARY KEY,

@@ -7,8 +7,8 @@ Veritabanı ve dağıtık sistemler dersi projesidir. Sistem tek makinede, iki D
 ## Mimari
 
 - **PostgreSQL**: tüm veri (görsel bilgileri, renkler, vektörler, tahminler, metrikler) burada tutulur.
-- **CLIP** (`openai/clip-vit-base-patch32`): her görseli 512 sayılık bir vektöre çevirir. Vektörler `poster_embeddings` tablosunda JSONB olarak saklanır.
-- **Logistic Regression**: CLIP vektörleriyle kategori tahmini yapar. Sonuçlar `predictions` ve `model_metrics` tablolarına yazılır.
+- **Görsel özellikler** (OpenCV): her görselden parlaklık, kontrast, doygunluk, renklilik, kenar yoğunluğu ve renk histogramlarından oluşan 26 sayılık bir vektör çıkarılır. Vektörler `poster_features` tablosunda JSONB olarak saklanır.
+- **Logistic Regression**: bu özelliklerle kategori tahmini yapar. Sonuçlar `predictions` ve `model_metrics` tablolarına yazılır.
 - **kNN**: her görsel için en benzer 5 görseli bulur, `similarity_results` tablosuna yazar.
 - **Streamlit**: web arayüzü. Veriyi doğrudan PostgreSQL'den okur.
 - **Docker Compose**: veritabanı ve uygulamayı tek komutla ayağa kaldırır.
@@ -43,9 +43,8 @@ Sonra tarayıcıda `http://localhost:8501` adresini aç.
 | Tablo | Amaç |
 |---|---|
 | `posters` | Görsel bilgileri: başlık, sanatçı, tarih, teknik, kategori, kaynak |
-| `poster_features` | Parlaklık, kontrast, doygunluk, renklilik |
+| `poster_features` | Parlaklık, kontrast, doygunluk, renklilik ve özellik vektörü (JSONB) |
 | `palette_colors` | Her görselin 8 renkli paleti |
-| `poster_embeddings` | CLIP vektörleri (JSONB) |
 | `similarity_results` | Her görsel için en benzer 5 görsel |
 | `predictions` | Model tahminleri (train/test işaretli) |
 | `model_metrics` | Accuracy, precision, recall, F1, confusion matrix |
@@ -54,11 +53,12 @@ Sonra tarayıcıda `http://localhost:8501` adresini aç.
 
 ## Model sonuçları
 
-Logistic Regression, CLIP vektörleri üzerinde. %75 eğitim (450), %25 test (150), 3 sınıf:
+Logistic Regression, elle çıkarılmış görsel özellikler üzerinde. %75 eğitim (450), %25 test (150), 3 sınıf:
 
-- Accuracy / Precision / Recall / F1 (macro): yaklaşık **0.987**
+- Accuracy: **0.847**
+- Precision / Recall / F1 (macro): **0.846 / 0.847 / 0.846**
 - Rastgele tahmin (baseline): 0.333
-- Önerilen görsellerin %89.7'si aynı kategoriden
+- Önerilen görsellerin %74.1'i aynı kategoriden (rastgele öneride yaklaşık %33)
 
 Detaylı tablolar uygulamadaki **Model Performance** sayfasında.
 
@@ -81,7 +81,6 @@ python src/download_chicago.py
 python src/import_data.py
 python src/fill_details.py
 python src/extract_colors.py
-python src/extract_clip.py
 python src/find_similar.py
 python src/train_classifier.py
 streamlit run app.py

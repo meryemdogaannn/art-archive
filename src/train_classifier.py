@@ -5,22 +5,25 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import (accuracy_score, classification_report,
                              confusion_matrix, precision_recall_fscore_support)
 from sklearn.model_selection import train_test_split
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
 
 from db import get_connection
+from features import to_vector
 
 conn = get_connection()
 cur = conn.cursor()
 
 
 cur.execute("""
-    SELECT p.poster_id, p.primary_genre, e.embedding
-    FROM posters p JOIN poster_embeddings e ON e.poster_id = p.poster_id
+    SELECT p.poster_id, p.primary_genre, f.feature_vector
+    FROM posters p JOIN poster_features f ON f.poster_id = p.poster_id
     ORDER BY p.poster_id
 """)
 rows = cur.fetchall()
 ids = np.array([r[0] for r in rows])
 y = np.array([r[1] for r in rows])
-X = np.array([r[2] for r in rows], dtype=np.float32)
+X = np.array([to_vector(r[2]) for r in rows])
 labels = sorted(set(y))
 
 
@@ -28,7 +31,7 @@ X_tr, X_te, y_tr, y_te, id_tr, id_te = train_test_split(
     X, y, ids, test_size=0.25, random_state=42, stratify=y)
 
 
-model = LogisticRegression(max_iter=2000).fit(X_tr, y_tr)
+model = make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000)).fit(X_tr, y_tr)
 baseline = DummyClassifier(strategy="most_frequent").fit(X_tr, y_tr)
 
 pred = model.predict(X_te)
