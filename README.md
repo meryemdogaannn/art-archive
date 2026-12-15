@@ -1,6 +1,6 @@
 # Art Archive
 
-Resim, fotoğraf ve grafik tasarım koleksiyonunu inceleyen bir web uygulaması. Bir görsel seçilir ya da yüklenir; uygulama renk paletini çıkarır (Aseprite için `.gpl` olarak indirilebilir), benzer görselleri önerir ve yüklenen görselin kategorisini tahmin eder.
+Resim, fotoğraf ve grafik tasarım koleksiyonunu inceleyen bir web uygulaması. Bir görsel seçilir ya da yüklenir; uygulama renk paletini çıkarır , benzer görselleri önerir ve yüklenen görselin kategorisini tahmin eder.
 
 Veritabanı ve dağıtık sistemler dersi projesidir. Sistem tek makinede, iki Docker konteyneri (veritabanı ve uygulama) olarak çalışır.
 
