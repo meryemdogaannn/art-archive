@@ -1,6 +1,6 @@
 # Art Archive
 
-Resim, fotoğraf ve grafik tasarım koleksiyonunu inceleyen bir web uygulaması. Bir görsel seçilir ya da yüklenir; uygulama renk paletini çıkarır , benzer görselleri önerir ve yüklenen görselin kategorisini tahmin eder.
+Resim, fotoğraf ve grafik tasarım koleksiyonunu inceleyen bir web uygulaması. Bir görsel seçilir ya da yüklenir; uygulama renk paletini çıkarır, benzer görselleri önerir ve yüklenen görselin kategorisini tahmin eder.
 
 Veritabanı ve dağıtık sistemler dersi projesidir. Sistem tek makinede, iki Docker konteyneri (veritabanı ve uygulama) olarak çalışır.
 
@@ -9,7 +9,7 @@ Veritabanı ve dağıtık sistemler dersi projesidir. Sistem tek makinede, iki D
 - **PostgreSQL**: tüm veri (görsel bilgileri, renkler, vektörler, tahminler, metrikler) burada tutulur.
 - **CLIP** (`openai/clip-vit-base-patch32`): her görseli 512 sayılık bir vektöre çevirir. Vektörler `poster_embeddings` tablosunda JSONB olarak saklanır.
 - **Logistic Regression**: CLIP vektörleriyle kategori tahmini yapar. Sonuçlar `predictions` ve `model_metrics` tablolarına yazılır.
-- **kNN (cosine)**: her görsel için en benzer 5 görseli bulur, `similarity_results` tablosuna yazar.
+- **kNN**: her görsel için en benzer 5 görseli bulur, `similarity_results` tablosuna yazar.
 - **Streamlit**: web arayüzü. Veriyi doğrudan PostgreSQL'den okur.
 - **Docker Compose**: veritabanı ve uygulamayı tek komutla ayağa kaldırır.
 
@@ -23,7 +23,7 @@ Art Institute of Chicago açık API'sinden alınan, kamu malı (public domain) 6
 | Photographs | 200 |
 | Graphic Design & Prints | 200 |
 
-## Hızlı başlangıç (Docker)
+## Docker
 
 Gereken tek şey [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
@@ -31,14 +31,12 @@ Gereken tek şey [Docker Desktop](https://www.docker.com/products/docker-desktop
 git clone https://github.com/meryemdogaannn/art-archive.git
 cd art-archive
 docker compose up --build
+
+Durdurmak için `Ctrl + C`, veriyi sıfırlamak için `docker compose down -v`.
 ```
 
 Sonra tarayıcıda `http://localhost:8501` adresini aç.
 
-- İlk çalıştırmada veritabanı `db/backup.sql` dosyasından otomatik doldurulur, ayrıca bir şey çalıştırmak gerekmez.
-- Kendi görselini yüklediğinde CLIP modeli ilk kullanımda internetten indirilir, bu yüzden ilk analiz biraz sürebilir.
-- Veritabanı portu bilgisayarında `5433` olarak açılır (kullanıcı: `postgres`, şifre: `postgres`, veritabanı: `poster_db`).
-- Durdurmak için `Ctrl + C`. Veriyi tamamen sıfırlamak için `docker compose down -v`.
 
 ## Veritabanı tabloları
 
@@ -64,7 +62,7 @@ Logistic Regression, CLIP vektörleri üzerinde. %75 eğitim (450), %25 test (15
 
 Detaylı tablolar uygulamadaki **Model Performance** sayfasında.
 
-## Sıfırdan kurulum (Docker olmadan)
+## Sıfırdan kurulum
 
 PostgreSQL ve Python 3.12+ gerekir.
 
