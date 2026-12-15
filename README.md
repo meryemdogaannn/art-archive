@@ -28,8 +28,8 @@ Art Institute of Chicago açık API'sinden alınan, kamu malı (public domain) 6
 Gereken tek şey [Docker Desktop](https://www.docker.com/products/docker-desktop/).
 
 ```bash
-git clone <repo-adresi>
-cd <repo-klasoru>
+git clone https://github.com/meryemdogaannn/art-archive.git
+cd art-archive
 docker compose up --build
 ```
 
