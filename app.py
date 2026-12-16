@@ -230,10 +230,6 @@ def show_analysis(selected):
 # ÜST BÖLÜM
 
 st.markdown('<div class="brand">◈ ART ARCHIVE</div>', unsafe_allow_html=True)
-st.markdown('<div class="subtle">VISUAL COLLECTION / 2026</div>', unsafe_allow_html=True)
-st.markdown('<div class="hero">Discover Visual Worlds.</div>', unsafe_allow_html=True)
-st.markdown('<div class="subtle">Explore images through color, composition and visual similarity.</div>',
-            unsafe_allow_html=True)
 st.divider()
 
 MODES = ["Browse the collection", "Upload my own image"]

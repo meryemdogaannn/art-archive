@@ -9,7 +9,6 @@ from db import get_connection
 
 st.set_page_config(page_title="Model Performance", layout="wide")
 st.title("Model Performance")
-st.caption("Logistic Regression on handcrafted image features, evaluated on a held-out test set. ")
 
 
 def fetch(sql):
@@ -66,7 +65,7 @@ sql = ("SELECT a.title, p.true_genre AS true_category, p.predicted_genre AS pred
 st.dataframe(fetch(sql), width="stretch")
 
 st.subheader("Recommendation system (kNN)")
-st.write("For every image the 5 nearest neighbours (euclidean distance on image features) are stored in "
+st.write("For every image the 5 nearest neighbours are stored in "
          "the table similarity_results.")
 sim = fetch("""SELECT count(*) AS rows_stored, round(avg(distance)::numeric, 4) AS mean_distance
                FROM similarity_results""")
