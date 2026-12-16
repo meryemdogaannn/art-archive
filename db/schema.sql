@@ -11,7 +11,14 @@ CREATE TABLE IF NOT EXISTS posters (
     source_url    TEXT
 );
 
-
+CREATE TABLE IF NOT EXISTS poster_features (
+    poster_id      INT PRIMARY KEY REFERENCES posters(poster_id) ON DELETE CASCADE,
+    brightness     DOUBLE PRECISION,
+    contrast       DOUBLE PRECISION,
+    saturation     DOUBLE PRECISION,
+    colorfulness   DOUBLE PRECISION,
+    feature_vector JSONB
+);
 
 CREATE TABLE IF NOT EXISTS palette_colors (
     id         SERIAL PRIMARY KEY,

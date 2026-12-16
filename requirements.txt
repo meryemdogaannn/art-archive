@@ -6,3 +6,11 @@ opencv-python-headless
 Pillow
 streamlit
 requests
+
+
+
+
+
+
+
+
